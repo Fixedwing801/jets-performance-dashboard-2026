@@ -1,34 +1,34 @@
 {
-  "generated_utc": "2026-11-23T08:03:18.142238+00:00",
+  "generated_utc": "2026-12-01T14:00:05.759843+00:00",
   "source_file": "jets_game_review_charting.csv",
   "source_present": true,
   "comparison_available": true,
-  "latest_week": 10,
+  "latest_week": 11,
   "latest_game_ids": [
-    "2026_10_BUF_NYJ"
+    "2026_11_NYJ_LAC"
   ],
   "latest_opponents": [
-    "BUF"
+    "LAC"
   ],
   "latest_charting_plays_by_game_side": {
-    "2026_10_BUF_NYJ|offense": 68,
-    "2026_10_BUF_NYJ|defense": 51
+    "2026_11_NYJ_LAC|offense": 59,
+    "2026_11_NYJ_LAC|defense": 57
   },
   "latest_pass_charting_plays_by_game_side": {
-    "2026_10_BUF_NYJ|offense": 45,
-    "2026_10_BUF_NYJ|defense": 22
+    "2026_11_NYJ_LAC|offense": 22,
+    "2026_11_NYJ_LAC|defense": 27
   },
   "previous_games_by_side": {
-    "offense": 9,
-    "defense": 9
+    "offense": 10,
+    "defense": 10
   },
   "previous_charting_plays_by_side": {
-    "offense": 525,
-    "defense": 563
+    "offense": 593,
+    "defense": 614
   },
   "previous_pass_charting_plays_by_side": {
-    "offense": 301,
-    "defense": 292
+    "offense": 346,
+    "defense": 314
   },
   "comparison_rows": 28,
   "weighting": "Each previous-game metric is weighted by its own count of non-missing FTN charted plays within that metric's defined population; missing values are excluded, never treated as zero.",

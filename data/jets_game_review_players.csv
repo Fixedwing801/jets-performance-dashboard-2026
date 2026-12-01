@@ -1,17 +1,17 @@
-week,side,player,player_id,position,snap_share,data_basis,completions,pass_attempts,passing_interceptions,passing_yards,rushing_yards,receiving_yards,total_yards,total_tds,touches,total_tackles,sacks,qb_hits,interceptions,passes_defended,tackles_for_loss,forced_fumbles,disruption_events
-11,offense,Geno Smith,00-0030565,QB,,Box score only; snap counts pending,17.0,21.0,0.0,176.0,4.0,0.0,180.0,3.0,1.0,,,,,,,,
-11,offense,Breece Hall,00-0038120,RB,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,86.0,14.0,100.0,1.0,23.0,,,,,,,,
-11,offense,Braelon Allen,00-0039794,RB,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,75.0,9.0,84.0,0.0,17.0,,,,,,,,
-11,offense,Garrett Wilson,00-0037740,WR,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,39.0,39.0,0.0,3.0,,,,,,,,
-11,offense,Adonai Mitchell,00-0039890,WR,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,30.0,30.0,0.0,2.0,,,,,,,,
-11,offense,Kenyon Sadiq,00-0041032,TE,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,30.0,30.0,0.0,3.0,,,,,,,,
-11,offense,Mason Taylor,00-0040736,TE,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,25.0,25.0,0.0,2.0,,,,,,,,
-11,offense,Sterling Shepard,00-0032385,WR,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,24.0,24.0,2.0,2.0,,,,,,,,
-11,defense,David Bailey,00-0041026,LB,,Box score only; snap counts pending,,,,,,,,,,5.0,2.0,2.0,0.0,1.0,2.0,1.0,7.0
-11,defense,Jowon Briggs,00-0039431,DE,,Box score only; snap counts pending,,,,,,,,,,3.0,1.5,2.0,0.0,0.0,1.0,0.0,4.5
-11,defense,Harrison Phillips,00-0034782,DT,,Box score only; snap counts pending,,,,,,,,,,6.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0
-11,defense,Minkah Fitzpatrick,00-0034789,FS,,Box score only; snap counts pending,,,,,,,,,,6.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
-11,defense,Darrell Jackson Jr.,00-0041549,DT,,Box score only; snap counts pending,,,,,,,,,,4.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
-11,defense,Jack Heflin,00-0036788,DT,,Box score only; snap counts pending,,,,,,,,,,1.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
-11,defense,Jamien Sherwood,00-0036500,LB,,Box score only; snap counts pending,,,,,,,,,,11.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
-11,defense,Demario Davis,00-0029607,OLB,,Box score only; snap counts pending,,,,,,,,,,6.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+week,side,player,position,offense_snaps,snap_share,stats_record_status,total_yards,total_tds,touches,passing_yards,rushing_yards,receiving_yards,passing_epa,receiving_epa,targets,receptions,data_basis,defense_snaps,total_tackles,sacks,qb_hits,interceptions,passes_defended,tackles_for_loss,forced_fumbles,disruption_events
+12,offense,Geno Smith,QB,54.0,1.0,Recorded,241.0,1.0,2.0,243.0,-2.0,0.0,6.044891540611431,0.0,0.0,0.0,Snap-linked box score,,,,,,,,,
+12,offense,Garrett Wilson,WR,41.0,0.76,Recorded,94.0,0.0,4.0,0.0,0.0,94.0,0.0,0.0909059627413146,5.0,4.0,Snap-linked box score,,,,,,,,,
+12,offense,Braelon Allen,RB,33.0,0.61,Recorded,74.0,0.0,14.0,0.0,54.0,20.0,0.0,1.0403376647454363,2.0,1.0,Snap-linked box score,,,,,,,,,
+12,offense,Adonai Mitchell,WR,35.0,0.65,Recorded,65.0,1.0,3.0,0.0,0.0,65.0,0.0,4.168656373747466,4.0,3.0,Snap-linked box score,,,,,,,,,
+12,offense,Mason Taylor,TE,42.0,0.78,Recorded,50.0,0.0,3.0,0.0,0.0,50.0,0.0,2.07000452130328,3.0,3.0,Snap-linked box score,,,,,,,,,
+12,offense,Breece Hall,RB,19.0,0.35,Recorded,23.0,0.0,11.0,0.0,23.0,0.0,0.0,-1.717991655350611,2.0,0.0,Snap-linked box score,,,,,,,,,
+12,offense,Kenyon Sadiq,TE,28.0,0.52,Recorded,9.0,0.0,2.0,0.0,0.0,9.0,0.0,-1.4502425401060677,2.0,2.0,Snap-linked box score,,,,,,,,,
+12,offense,Andrew Beck,FB,7.0,0.13,Recorded,3.0,1.0,2.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,Snap-linked box score,,,,,,,,,
+12,defense,David Bailey,DE,,0.62,Recorded,,,,,,,,,,,Snap-linked box score,45.0,4.0,2.0,3.0,0.0,0.0,2.0,0.0,7.0
+12,defense,Kingsley Enagbare,DE,,0.64,Recorded,,,,,,,,,,,Snap-linked box score,47.0,2.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0
+12,defense,Demario Davis,LB,,0.78,Recorded,,,,,,,,,,,Snap-linked box score,57.0,5.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0
+12,defense,Minkah Fitzpatrick,S,,1.0,Recorded,,,,,,,,,,,Snap-linked box score,73.0,8.0,0.0,0.0,1.0,2.0,1.0,0.0,2.0
+12,defense,Will McDonald,DE,,0.64,Recorded,,,,,,,,,,,Snap-linked box score,47.0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0
+12,defense,Jack Heflin,DL,,0.41,Recorded,,,,,,,,,,,Snap-linked box score,30.0,2.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
+12,defense,Jowon Briggs,DL,,0.36,Recorded,,,,,,,,,,,Snap-linked box score,26.0,2.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
+12,defense,Brandon Stephens,CB,,0.96,Recorded,,,,,,,,,,,Snap-linked box score,70.0,6.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0

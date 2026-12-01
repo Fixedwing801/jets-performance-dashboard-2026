@@ -47,6 +47,10 @@ week,game_type,team,position,gsis_id,full_name,report_status,report_primary_inju
 10,REG,NYJ,CB,00-0039372,Jarvis Brownlee Jr.,Questionable,Illness,,Illness,,Limited Participation in Practice,jarvisbrownlee,,,,,0.0,No recorded defensive snaps
 10,REG,NYJ,S,00-0041120,VJ Payne,Questionable,Knee,,Knee,,Full Participation in Practice,vjpayne,,,,,0.0,No recorded defensive snaps
 11,REG,NYJ,DT,00-0033051,David Onyemata,Out,Abdomen,,Abdomen,,Limited Participation in Practice,davidonyemata,,,,,0.0,No recorded defensive snaps
-11,REG,NYJ,DT,00-0034782,Harrison Phillips,Questionable,Ankle,,Ankle,,Limited Participation in Practice,harrisonphillips,,,,,0.0,No recorded defensive snaps
-11,REG,NYJ,DE,00-0036902,Joseph Ossai,Questionable,Foot,Ankle,Foot,Ankle,Full Participation in Practice,josephossai,,,,,0.0,No recorded defensive snaps
+11,REG,NYJ,DT,00-0034782,Harrison Phillips,Questionable,Ankle,,Ankle,,Limited Participation in Practice,harrisonphillips,Harrison Phillips,28.0,0.47,Rotation,28.0,Played defensive snaps
+11,REG,NYJ,DE,00-0036902,Joseph Ossai,Questionable,Foot,Ankle,Foot,Ankle,Full Participation in Practice,josephossai,Joseph Ossai,28.0,0.47,Rotation,28.0,Played defensive snaps
 11,REG,NYJ,LB,00-0039347,Trevin Wallace,Questionable,Groin,,Groin,,Full Participation in Practice,trevinwallace,,,,,0.0,No recorded defensive snaps
+12,REG,NYJ,DT,00-0033051,David Onyemata,Out,Abdomen,,Abdomen,,Full Participation in Practice,davidonyemata,,,,,0.0,No recorded defensive snaps
+12,REG,NYJ,DT,00-0034782,Harrison Phillips,Questionable,Ankle,,Ankle,,Limited Participation in Practice,harrisonphillips,Harrison Phillips,31.0,0.42,Rotation,31.0,Played defensive snaps
+12,REG,NYJ,DE,00-0036902,Joseph Ossai,,,,Ankle,Foot,Full Participation in Practice,josephossai,Joseph Ossai,41.0,0.56,Regular,41.0,Played defensive snaps
+12,REG,NYJ,DT,00-0039886,T'Vondre Sweat,Questionable,Knee,,Knee,,Full Participation in Practice,tvondresweat,T'Vondre Sweat,22.0,0.3,Rotation,22.0,Played defensive snaps

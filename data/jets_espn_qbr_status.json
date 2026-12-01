@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-23T08:03:12.495471+00:00",
+  "generated_utc": "2026-12-01T14:00:01.601180+00:00",
   "source": "ESPN Total QBR via nflverse/espnscrapeR",
   "status": "available",
-  "rows": 10,
+  "rows": 12,
   "columns": [
     "season",
     "game_week",
@@ -31,7 +31,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "weeks_present": [
     1,
@@ -42,10 +43,11 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
   ],
   "missing_game_weeks": [
-    4,
-    11
+    4
   ]
 }

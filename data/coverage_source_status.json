@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-23T08:02:55.225698+00:00",
+  "generated_utc": "2026-12-01T13:59:49.129593+00:00",
   "team": "NYJ",
   "seasons_requested": [
     2016,
@@ -48,10 +48,10 @@
     "2026": "Not yet available; provider release is after the postseason"
   },
   "license": "CC BY-SA 4.0; attribute nflverse and the underlying provider as specified",
-  "joined_dropbacks_all_teams": 210951,
+  "joined_dropbacks_all_teams": 210968,
   "joined_dropbacks_jets": 6191,
-  "labelled_man_zone_all_teams": 157714,
-  "labelled_shell_all_teams": 157714,
+  "labelled_man_zone_all_teams": 157718,
+  "labelled_shell_all_teams": 157718,
   "labelled_man_zone_jets": 4671,
   "labelled_shell_jets": 4671,
   "teams_covered_latest_season": [
@@ -97,14 +97,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 48434,
       "pbp_rows": 47651,
-      "joined_dropbacks": 20974,
+      "joined_dropbacks": 20976,
       "jets_dropbacks": 587,
       "man_zone_labelled": 0,
       "coverage_shell_labelled": 0,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 3076917,
-      "pbp_bytes": 19344382
+      "pbp_bytes": 21141040
     },
     {
       "season": 2017,
@@ -114,14 +114,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 47998,
       "pbp_rows": 47245,
-      "joined_dropbacks": 20338,
+      "joined_dropbacks": 20342,
       "jets_dropbacks": 607,
       "man_zone_labelled": 0,
       "coverage_shell_labelled": 0,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2943355,
-      "pbp_bytes": 19050401
+      "pbp_bytes": 20822225
     },
     {
       "season": 2018,
@@ -131,14 +131,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 47875,
       "pbp_rows": 47109,
-      "joined_dropbacks": 20650,
+      "joined_dropbacks": 20652,
       "jets_dropbacks": 647,
       "man_zone_labelled": 18315,
       "coverage_shell_labelled": 18315,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2978916,
-      "pbp_bytes": 19072097
+      "pbp_bytes": 20807683
     },
     {
       "season": 2019,
@@ -148,14 +148,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 48034,
       "pbp_rows": 47260,
-      "joined_dropbacks": 20743,
+      "joined_dropbacks": 20744,
       "jets_dropbacks": 650,
       "man_zone_labelled": 18413,
       "coverage_shell_labelled": 18413,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2992048,
-      "pbp_bytes": 19119729
+      "pbp_bytes": 20903448
     },
     {
       "season": 2020,
@@ -169,10 +169,10 @@
       "jets_dropbacks": 645,
       "man_zone_labelled": 18842,
       "coverage_shell_labelled": 18842,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2849568,
-      "pbp_bytes": 19286459
+      "pbp_bytes": 21057106
     },
     {
       "season": 2021,
@@ -182,14 +182,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 50714,
       "pbp_rows": 49922,
-      "joined_dropbacks": 21960,
+      "joined_dropbacks": 21961,
       "jets_dropbacks": 645,
       "man_zone_labelled": 19541,
       "coverage_shell_labelled": 19541,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2949474,
-      "pbp_bytes": 20249925
+      "pbp_bytes": 22101641
     },
     {
       "season": 2022,
@@ -199,14 +199,14 @@
       "provider_era": "NFL Next Gen Stats via nflverse",
       "participation_rows": 50150,
       "pbp_rows": 49434,
-      "joined_dropbacks": 21352,
+      "joined_dropbacks": 21354,
       "jets_dropbacks": 632,
       "man_zone_labelled": 18912,
       "coverage_shell_labelled": 18912,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 2941018,
-      "pbp_bytes": 20426548
+      "pbp_bytes": 22234819
     },
     {
       "season": 2023,
@@ -216,14 +216,14 @@
       "provider_era": "FTN Data via nflverse",
       "participation_rows": 46168,
       "pbp_rows": 49665,
-      "joined_dropbacks": 21819,
+      "joined_dropbacks": 21824,
       "jets_dropbacks": 600,
-      "man_zone_labelled": 21730,
-      "coverage_shell_labelled": 21730,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "man_zone_labelled": 21734,
+      "coverage_shell_labelled": 21734,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 4700238,
-      "pbp_bytes": 20534088
+      "pbp_bytes": 22380522
     },
     {
       "season": 2024,
@@ -237,10 +237,10 @@
       "jets_dropbacks": 599,
       "man_zone_labelled": 21092,
       "coverage_shell_labelled": 21092,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 4644767,
-      "pbp_bytes": 20597560
+      "pbp_bytes": 22221617
     },
     {
       "season": 2025,
@@ -254,10 +254,10 @@
       "jets_dropbacks": 579,
       "man_zone_labelled": 20869,
       "coverage_shell_labelled": 20869,
-      "participation_downloaded": false,
-      "pbp_downloaded": false,
+      "participation_downloaded": true,
+      "pbp_downloaded": true,
       "participation_bytes": 4741443,
-      "pbp_bytes": 20337029
+      "pbp_bytes": 22156333
     }
   ]
 }

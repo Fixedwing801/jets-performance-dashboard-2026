@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-23T08:02:35.766956+00:00",
+  "generated_utc": "2026-12-01T13:59:28.689332+00:00",
   "source": "nflverse 2026 play-by-play",
-  "special_teams_plays": 4346,
+  "special_teams_plays": 4816,
   "teams": 32,
   "weeks": [
     1,
@@ -14,7 +14,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "metrics": [
     "EPA/play",
