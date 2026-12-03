@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T13:59:49.129593+00:00",
+  "generated_utc": "2026-12-03T13:06:03.938332+00:00",
   "team": "NYJ",
   "seasons_requested": [
     2016,
@@ -101,8 +101,8 @@
       "jets_dropbacks": 587,
       "man_zone_labelled": 0,
       "coverage_shell_labelled": 0,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 3076917,
       "pbp_bytes": 21141040
     },
@@ -118,8 +118,8 @@
       "jets_dropbacks": 607,
       "man_zone_labelled": 0,
       "coverage_shell_labelled": 0,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2943355,
       "pbp_bytes": 20822225
     },
@@ -135,8 +135,8 @@
       "jets_dropbacks": 647,
       "man_zone_labelled": 18315,
       "coverage_shell_labelled": 18315,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2978916,
       "pbp_bytes": 20807683
     },
@@ -152,8 +152,8 @@
       "jets_dropbacks": 650,
       "man_zone_labelled": 18413,
       "coverage_shell_labelled": 18413,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2992048,
       "pbp_bytes": 20903448
     },
@@ -169,8 +169,8 @@
       "jets_dropbacks": 645,
       "man_zone_labelled": 18842,
       "coverage_shell_labelled": 18842,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2849568,
       "pbp_bytes": 21057106
     },
@@ -186,8 +186,8 @@
       "jets_dropbacks": 645,
       "man_zone_labelled": 19541,
       "coverage_shell_labelled": 19541,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2949474,
       "pbp_bytes": 22101641
     },
@@ -203,8 +203,8 @@
       "jets_dropbacks": 632,
       "man_zone_labelled": 18912,
       "coverage_shell_labelled": 18912,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 2941018,
       "pbp_bytes": 22234819
     },
@@ -220,8 +220,8 @@
       "jets_dropbacks": 600,
       "man_zone_labelled": 21734,
       "coverage_shell_labelled": 21734,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 4700238,
       "pbp_bytes": 22380522
     },
@@ -237,8 +237,8 @@
       "jets_dropbacks": 599,
       "man_zone_labelled": 21092,
       "coverage_shell_labelled": 21092,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 4644767,
       "pbp_bytes": 22221617
     },
@@ -254,8 +254,8 @@
       "jets_dropbacks": 579,
       "man_zone_labelled": 20869,
       "coverage_shell_labelled": 20869,
-      "participation_downloaded": true,
-      "pbp_downloaded": true,
+      "participation_downloaded": false,
+      "pbp_downloaded": false,
       "participation_bytes": 4741443,
       "pbp_bytes": 22156333
     }

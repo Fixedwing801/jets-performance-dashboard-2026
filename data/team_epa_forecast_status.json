@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T13:59:51.086410+00:00",
+  "generated_utc": "2026-12-03T13:06:05.928541+00:00",
   "source": "nflverse 2026 play-by-play",
   "latest_week": 12,
   "forecast_week": 13,
@@ -19,7 +19,7 @@
       "observations": 262,
       "mae": 0.13399401281146367,
       "rmse": 0.17300660570813786,
-      "mean_error": 0.010215691391247063
+      "mean_error": 0.01021569139124706
     },
     {
       "side": "defense",
@@ -27,7 +27,7 @@
       "observations": 262,
       "mae": 0.13473493762713604,
       "rmse": 0.17369520315862888,
-      "mean_error": 0.013547777413651502
+      "mean_error": 0.0135477774136515
     },
     {
       "side": "defense",
@@ -41,7 +41,7 @@
       "side": "offense",
       "model": "blended_recent_and_season",
       "observations": 262,
-      "mae": 0.1321280618051757,
+      "mae": 0.13212806180517572,
       "rmse": 0.16436300821017086,
       "mean_error": 0.010847428593269896
     },
@@ -51,7 +51,7 @@
       "observations": 262,
       "mae": 0.13274842407686255,
       "rmse": 0.16535323798004514,
-      "mean_error": 0.01413986892421738
+      "mean_error": 0.014139868924217376
     },
     {
       "side": "offense",
@@ -59,7 +59,7 @@
       "observations": 262,
       "mae": 0.13473071945317694,
       "rmse": 0.1697375126838019,
-      "mean_error": 0.014335536985842843
+      "mean_error": 0.014335536985842839
     }
   ]
 }
