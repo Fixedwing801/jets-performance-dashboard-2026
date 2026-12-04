@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T13:05:47.631917+00:00",
+  "generated_utc": "2026-12-04T20:14:38.274238+00:00",
   "source": "nflverse 2026 play-by-play; eligible run/pass plays with non-null EPA",
   "weeks": [
     1,
@@ -13,7 +13,8 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "teams": [
     "ARI",
@@ -50,7 +51,7 @@
     "WAS"
   ],
   "team_count": 32,
-  "rows": 716,
+  "rows": 720,
   "teams_by_week": {
     "1": 32,
     "2": 32,
@@ -63,7 +64,8 @@
     "9": 30,
     "10": 28,
     "11": 26,
-    "12": 32
+    "12": 32,
+    "13": 2
   },
   "week_status": {
     "1": {
@@ -197,18 +199,43 @@
       "teams_on_bye": 0,
       "missing_game_ids": [],
       "unexpected_game_ids": []
+    },
+    "13": {
+      "status": "partial",
+      "games_expected": 14,
+      "games_present": 1,
+      "games_missing": 13,
+      "teams_scheduled": 28,
+      "teams_present": 2,
+      "teams_on_bye": 4,
+      "missing_game_ids": [
+        "2026_13_BUF_NE",
+        "2026_13_CAR_MIN",
+        "2026_13_CIN_CLE",
+        "2026_13_DAL_SEA",
+        "2026_13_DET_ATL",
+        "2026_13_GB_NO",
+        "2026_13_HOU_PIT",
+        "2026_13_JAX_CHI",
+        "2026_13_LAC_TB",
+        "2026_13_MIA_DEN",
+        "2026_13_PHI_ARI",
+        "2026_13_SF_NYG",
+        "2026_13_WAS_TEN"
+      ],
+      "unexpected_game_ids": []
     }
   },
-  "latest_week_team_count": 32,
-  "latest_week_status": "all_scheduled_games_represented",
-  "latest_week_expected_games": 16,
-  "latest_week_games_present": 16,
-  "latest_week_games_missing": 0,
-  "latest_week_teams_on_bye": 0,
+  "latest_week_team_count": 2,
+  "latest_week_status": "partial",
+  "latest_week_expected_games": 14,
+  "latest_week_games_present": 1,
+  "latest_week_games_missing": 13,
+  "latest_week_teams_on_bye": 4,
   "schedule_source_status": "available",
-  "schedule_last_successful_utc": "2026-12-03T13:05:40.671860+00:00",
+  "schedule_last_successful_utc": "2026-12-04T20:14:28.396015+00:00",
   "schedule_file_available": true,
-  "eligible_team_week_plays": 21980,
+  "eligible_team_week_plays": 22098,
   "bye_weeks_and_missing_team_weeks": "not zero-filled or interpolated",
   "validation": "passed: team/week keys, split denominators, weighted EPA, weekly offense/defense totals and schedule game-ID coverage where available"
 }

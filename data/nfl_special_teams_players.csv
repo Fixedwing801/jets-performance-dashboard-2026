@@ -1,45 +1,46 @@
 team,role,player,field_goals,field_goals_over_expected,extra_points,punts,punt_gross_avg,inside_20,returns,return_avg,return_long,returns_20_plus,return_touchdowns,fumbles_lost
-ARI,Kicker,C.Ryland,23/25,1.068726445743991,19/20,,,,,,,,,
-ATL,Kicker,J.Moody,2/2,0.06790123456790131,3/3,,,,,,,,,
-ATL,Kicker,N.Folk,13/18,-2.5114619883040916,17/18,,,,,,,,,
+ARI,Kicker,C.Ryland,23/25,1.1205556217482808,19/20,,,,,,,,,
+ATL,Kicker,J.Moody,2/2,0.06727828746177367,3/3,,,,,,,,,
+ATL,Kicker,N.Folk,13/18,-2.483221732396043,17/18,,,,,,,,,
 BAL,Kicker,J.Moody,1/1,0.31000000000000005,1/1,,,,,,,,,
-BAL,Kicker,R.Patterson,6/7,-0.6076998050682256,8/8,,,,,,,,,
-BAL,Kicker,T.Loop,13/17,-1.269363222871993,18/18,,,,,,,,,
-BUF,Kicker,T.Bass,26/27,2.9315334632878454,30/32,,,,,,,,,
-CAR,Kicker,R.Fitzgerald,18/20,0.9871345029239755,26/31,,,,,,,,,
-CHI,Kicker,C.Santos,18/22,-0.7903183885640033,33/34,,,,,,,,,
-CIN,Kicker,E.McPherson,17/18,2.128797920727745,36/37,,,,,,,,,
-CLE,Kicker,A.Szmyt,23/26,0.6880181936322245,16/17,,,,,,,,,
-DAL,Kicker,B.Aubrey,21/27,-1.1189148797920723,36/38,,,,,,,,,
-DEN,Kicker,W.Lutz,18/22,-0.7570760233918143,21/21,,,,,,,,,
-DET,Kicker,J.Bates,19/21,0.7782781026640677,36/37,,,,,,,,,
-GB,Kicker,T.Smack,17/23,-2.4470760233918156,22/25,,,,,,,,,
-HOU,Kicker,K.Fairbairn,24/26,2.6043274853801144,29/29,,,,,,,,,
-IND,Kicker,S.Shrader,27/31,2.0661663417803666,22/23,,,,,,,,,
-JAX,Kicker,C.Little,25/27,2.240825211176084,33/34,,,,,,,,,
-KC,Kicker,H.Butker,15/23,-3.7735737491877828,32/33,,,,,,,,,
-LA,Kicker,B.Grupe,1/1,0.1885964912280702,0/0,,,,,,,,,
-LA,Kicker,B.McManus,9/9,0.924139051332034,16/16,,,,,,,,,
+BAL,Kicker,R.Patterson,6/7,-0.603359942809484,8/8,,,,,,,,,
+BAL,Kicker,T.Loop,13/17,-1.2405000198578193,18/18,,,,,,,,,
+BUF,Kicker,T.Bass,26/27,2.9709452321378897,30/32,,,,,,,,,
+CAR,Kicker,R.Fitzgerald,18/20,1.0215834624091507,26/31,,,,,,,,,
+CHI,Kicker,C.Santos,18/22,-0.749972199054767,33/34,,,,,,,,,
+CIN,Kicker,E.McPherson,17/18,2.1387235394574855,36/37,,,,,,,,,
+CLE,Kicker,A.Szmyt,23/26,0.7528877238968974,16/17,,,,,,,,,
+DAL,Kicker,B.Aubrey,21/27,-1.0847773938599623,36/38,,,,,,,,,
+DEN,Kicker,W.Lutz,18/22,-0.7040009531752673,21/21,,,,,,,,,
+DET,Kicker,J.Bates,19/21,0.8248329957504268,36/37,,,,,,,,,
+GB,Kicker,T.Smack,17/23,-2.3940009531752686,22/25,,,,,,,,,
+HOU,Kicker,K.Fairbairn,24/26,2.651193852019542,29/29,,,,,,,,,
+IND,Kicker,S.Shrader,27/31,2.131970292704235,22/23,,,,,,,,,
+JAX,Kicker,C.Little,25/27,2.2932773342865076,33/34,,,,,,,,,
+KC,Kicker,H.Butker,15/23,-3.726084435442232,32/33,,,,,,,,,
+KC,Kicker,J.Tucker,3/4,-0.543111322927837,0/0,,,,,,,,,
+LA,Kicker,B.Grupe,1/1,0.19480519480519476,0/0,,,,,,,,,
+LA,Kicker,B.McManus,10/11,0.1758608364112959,17/17,,,,,,,,,
 LA,Kicker,E.Evans,0/0,,1/1,,,,,,,,,
-LA,Kicker,H.Mevis,5/9,-2.490519818063678,14/14,,,,,,,,,
-LAC,Kicker,C.Dicker,20/22,0.502936972059775,16/16,,,,,,,,,
-LV,Kicker,M.Gay,25/27,1.6887264457439883,26/26,,,,,,,,,
-MIA,Kicker,D.Carlson,5/5,0.7218518518518522,0/0,,,,,,,,,
-MIA,Kicker,R.Patterson,7/9,-1.109103313840155,5/6,,,,,,,,,
-MIA,Kicker,Z.Gonzalez,6/10,-2.247004548408057,6/7,,,,,,,,,
-MIN,Kicker,W.Reichard,24/28,1.2243274853801118,18/18,,,,,,,,,
-NE,Kicker,A.Borregales,11/14,-1.4754126055880423,29/30,,,,,,,,,
-NO,Kicker,C.Smyth,7/9,-0.2809551656920073,5/5,,,,,,,,,
-NO,Kicker,D.Carlson,8/12,-1.505601039636126,16/18,,,,,,,,,
-NYG,Kicker,D.Zvada,22/29,-2.051013645224174,22/22,,,,,,,,,
-NYJ,Kicker,J.Sanders,30/34,0.754528914879792,18/19,,,,,,,,,
-PHI,Kicker,J.Elliott,13/14,1.783430799220275,21/21,,,,,,,,,
-PIT,Kicker,C.Boswell,24/29,-0.41522417153996116,21/21,,,,,,,,,
-SEA,Kicker,J.Myers,17/20,-0.2556725146198815,23/25,,,,,,,,,
-SF,Kicker,E.Pineiro,10/14,-1.7137491877842734,38/42,,,,,,,,,
-TB,Kicker,C.McLaughlin,22/24,1.432228719948018,23/23,,,,,,,,,
-TEN,Kicker,J.Slye,20/22,1.2096816114359967,19/19,,,,,,,,,
-WAS,Kicker,D.Stevens,24/28,0.5175828460038936,19/22,,,,,,,,,
+LA,Kicker,H.Mevis,5/9,-2.4538905437070575,14/14,,,,,,,,,
+LAC,Kicker,C.Dicker,20/22,0.5361400373327001,16/16,,,,,,,,,
+LV,Kicker,M.Gay,25/27,1.7405556217482818,26/26,,,,,,,,,
+MIA,Kicker,D.Carlson,5/5,0.7209174311926603,0/0,,,,,,,,,
+MIA,Kicker,R.Patterson,7/9,-1.0985547480042896,5/6,,,,,,,,,
+MIA,Kicker,Z.Gonzalez,6/10,-2.2358330354660634,6/7,,,,,,,,,
+MIN,Kicker,W.Reichard,24/28,1.2711938520195396,18/18,,,,,,,,,
+NE,Kicker,A.Borregales,11/14,-1.4468608761269302,29/30,,,,,,,,,
+NO,Kicker,C.Smyth,7/9,-0.2694721791969501,5/5,,,,,,,,,
+NO,Kicker,D.Carlson,8/12,-1.5006382302712566,16/18,,,,,,,,,
+NYG,Kicker,D.Zvada,22/29,-2.0174991063981906,22/22,,,,,,,,,
+NYJ,Kicker,J.Sanders,30/34,0.8051121966718284,18/19,,,,,,,,,
+PHI,Kicker,J.Elliott,13/14,1.8197486000238303,21/21,,,,,,,,,
+PIT,Kicker,C.Boswell,24/29,-0.36308352198260607,21/21,,,,,,,,,
+SEA,Kicker,J.Myers,17/20,-0.20880614798046082,23/25,,,,,,,,,
+SF,Kicker,E.Pineiro,10/14,-1.7097207990785943,38/42,,,,,,,,,
+TB,Kicker,C.McLaughlin,22/24,1.4784721394813118,23/23,,,,,,,,,
+TEN,Kicker,J.Slye,20/22,1.250027800945233,19/19,,,,,,,,,
+WAS,Kicker,D.Stevens,24/28,0.5573060884070031,19/22,,,,,,,,,
 ARI,Punter,B.Gillikin,,,,56.0,44.482142857142854,22.0,,,,,,
 ATL,Punter,J.Bailey,,,,41.0,48.65853658536585,17.0,,,,,,
 BAL,Punter,R.Eckley,,,,52.0,47.40384615384615,22.0,,,,,,
@@ -55,8 +56,8 @@ GB,Punter,D.Whelan,,,,43.0,49.674418604651166,17.0,,,,,,
 HOU,Punter,K.Kroeger,,,,45.0,46.86666666666667,13.0,,,,,,
 IND,Punter,R.Sanchez,,,,44.0,48.20454545454545,16.0,,,,,,
 JAX,Punter,L.Cooke,,,,34.0,48.26470588235294,13.0,,,,,,
-KC,Punter,M.Araiza,,,,42.0,49.42857142857143,14.0,,,,,,
-LA,Punter,E.Evans,,,,35.0,48.74285714285714,11.0,,,,,,
+KC,Punter,M.Araiza,,,,43.0,49.627906976744185,14.0,,,,,,
+LA,Punter,E.Evans,,,,39.0,48.717948717948715,12.0,,,,,,
 LAC,Punter,J.Scott,,,,47.0,45.787234042553195,16.0,,,,,,
 LV,Punter,A.Cole,,,,46.0,50.34782608695652,18.0,,,,,,
 MIA,Punter,B.Pinion,,,,30.0,44.6,9.0,,,,,,
@@ -147,13 +148,13 @@ JAX,Kickoff returner,A.Trammell,,,,,,,3.0,31.333333333333332,38.0,3.0,0.0,0.0
 JAX,Kickoff returner,J.Cameron,,,,,,,18.0,26.0,46.0,15.0,0.0,0.0
 KC,Kickoff returner,B.Smith,,,,,,,5.0,26.6,31.0,5.0,0.0,0.0
 KC,Kickoff returner,C.Allen,,,,,,,1.0,19.0,19.0,0.0,0.0,0.0
-KC,Kickoff returner,E.Johnson,,,,,,,11.0,28.90909090909091,44.0,10.0,0.0,0.0
+KC,Kickoff returner,E.Johnson,,,,,,,14.0,27.642857142857142,44.0,12.0,0.0,0.0
 KC,Kickoff returner,J.De Jesus,,,,,,,3.0,22.0,25.0,2.0,0.0,0.0
 KC,Kickoff returner,J.Royals,,,,,,,3.0,28.666666666666668,37.0,3.0,0.0,0.0
 KC,Kickoff returner,N.Carter,,,,,,,3.0,21.333333333333332,28.0,2.0,0.0,0.0
 KC,Kickoff returner,N.Remigio,,,,,,,12.0,26.5,44.0,10.0,0.0,0.0
 LA,Kickoff returner,A.Bachman,,,,,,,13.0,22.923076923076923,32.0,11.0,0.0,0.0
-LA,Kickoff returner,B.Presley,,,,,,,1.0,20.0,20.0,1.0,0.0,0.0
+LA,Kickoff returner,B.Presley,,,,,,,3.0,21.0,22.0,3.0,0.0,0.0
 LA,Kickoff returner,D.Connors,,,,,,,1.0,23.0,23.0,1.0,0.0,0.0
 LA,Kickoff returner,J.Whittington,,,,,,,12.0,26.333333333333332,34.0,11.0,0.0,0.0
 LA,Kickoff returner,R.Rivers,,,,,,,7.0,27.0,34.0,7.0,0.0,0.0
@@ -261,7 +262,7 @@ JAX,Punt returner,A.Abdullah,,,,,,,4.0,5.75,7.0,0.0,0.0,0.0
 JAX,Punt returner,J.Cameron,,,,,,,1.0,6.0,6.0,0.0,0.0,0.0
 JAX,Punt returner,P.Washington,,,,,,,7.0,7.714285714285714,12.0,0.0,0.0,0.0
 JAX,Punt returner,T.Hunter,,,,,,,1.0,1.0,1.0,0.0,0.0,0.0
-KC,Punt returner,J.Downs,,,,,,,3.0,7.333333333333333,11.0,0.0,0.0,0.0
+KC,Punt returner,J.Downs,,,,,,,5.0,9.0,18.0,0.0,0.0,0.0
 KC,Punt returner,N.Remigio,,,,,,,9.0,9.11111111111111,27.0,1.0,0.0,0.0
 LA,Punt returner,A.Bachman,,,,,,,7.0,6.714285714285714,15.0,0.0,0.0,0.0
 LA,Punt returner,X.Smith,,,,,,,7.0,12.285714285714286,19.0,0.0,0.0,0.0
