@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T20:15:04.709937+00:00",
+  "generated_utc": "2026-12-05T19:48:59.597519+00:00",
   "source": "nflverse 2026 play-by-play",
   "latest_week": 13,
   "forecast_week": 14,
@@ -51,15 +51,15 @@
       "observations": 264,
       "mae": 0.1324986578804955,
       "rmse": 0.16508976093747066,
-      "mean_error": 0.014788652388097661
+      "mean_error": 0.014788652388097658
     },
     {
       "side": "offense",
       "model": "league_average",
       "observations": 264,
       "mae": 0.13448969833147054,
-      "rmse": 0.1693319180393272,
-      "mean_error": 0.014288418560505852
+      "rmse": 0.16933191803932718,
+      "mean_error": 0.014288418560505849
     }
   ]
 }
