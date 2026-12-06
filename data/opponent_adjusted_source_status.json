@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T19:48:43.237656+00:00",
+  "generated_utc": "2026-12-06T19:47:21.338986+00:00",
   "latest_pbp_week": 13,
   "ratings_through_completed_week": 12,
   "excluded_incomplete_week": true,
@@ -11,7 +11,7 @@
       "url": "https://themarginsports.com/v1/nfl/team-epa.csv",
       "permission": "Free to use with credit; stable v1 feed documented by provider",
       "status": "available",
-      "checked_utc": "2026-12-05T19:48:42.942962+00:00",
+      "checked_utc": "2026-12-06T19:47:20.954889+00:00",
       "rows": 32,
       "columns": [
         "schema_version",
