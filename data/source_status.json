@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-06T19:47:06.615981+00:00",
+  "generated_utc": "2026-12-08T01:08:41.972426+00:00",
   "pipeline": "Jets Performance Lab",
   "sources": {
     "play_by_play_2026.csv.gz": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "checked_utc": "2026-12-06T19:47:06.616104+00:00",
+      "checked_utc": "2026-12-08T01:08:41.972565+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:06.616104+00:00",
-      "bytes": 12613098,
+      "last_successful_utc": "2026-12-08T01:08:41.972565+00:00",
+      "bytes": 13429277,
       "columns": [
         "play_id",
         "game_id",
@@ -384,16 +384,16 @@
         "pass_oe"
       ],
       "row_count_estimate": null,
-      "last_modified": "Sun, 06 Dec 2026 17:47:52 GMT",
-      "etag": "\"0x8DF53C10D7985F9\""
+      "last_modified": "Mon, 07 Dec 2026 22:44:43 GMT",
+      "etag": "\"0x8DF54B3AFC20955\""
     },
     "games.csv.gz": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv.gz",
-      "checked_utc": "2026-12-06T19:47:06.890020+00:00",
+      "checked_utc": "2026-12-08T01:08:42.423140+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:06.890020+00:00",
-      "bytes": 518270,
+      "last_successful_utc": "2026-12-08T01:08:42.423140+00:00",
+      "bytes": 518461,
       "columns": [
         "game_id",
         "season",
@@ -443,19 +443,17 @@
         "stadium"
       ],
       "row_count_estimate": null,
-      "last_modified": "Sun, 06 Dec 2026 19:16:01 GMT",
-      "etag": "\"0x8DF53CD5DEB4EB8\"",
+      "last_modified": "Tue, 08 Dec 2026 00:45:55 GMT",
+      "etag": "\"0x8DF54C49E752750\"",
       "purpose": "NFL schedule and expected game IDs for weekly play-by-play coverage validation"
     },
     "snap_counts_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:06.945599+00:00",
+      "checked_utc": "2026-12-08T01:08:42.585037+00:00",
       "status": "available",
-      "unchanged": true,
-      "last_successful_utc": "2026-12-04T20:14:28.643612+00:00",
-      "bytes": 167997,
-      "last_modified": "Fri, 04 Dec 2026 12:01:02 GMT",
-      "etag": "\"0x8DF51FE44931B57\"",
+      "unchanged": false,
+      "last_successful_utc": "2026-12-08T01:08:42.585037+00:00",
+      "bytes": 176253,
       "columns": [
         "game_id",
         "pfr_game_id",
@@ -474,16 +472,18 @@
         "st_snaps",
         "st_pct"
       ],
-      "row_count_estimate": 16801,
+      "row_count_estimate": 17924,
+      "last_modified": "Mon, 07 Dec 2026 12:01:21 GMT",
+      "etag": "\"0x8DF5459CF4356C1\"",
       "purpose": "PFR player participation and snap share"
     },
     "roster_weekly_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:06.986994+00:00",
+      "checked_utc": "2026-12-08T01:08:42.737725+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:06.986994+00:00",
-      "bytes": 830325,
+      "last_successful_utc": "2026-12-08T01:08:42.737725+00:00",
+      "bytes": 830403,
       "columns": [
         "season",
         "team",
@@ -523,17 +523,17 @@
         "draft_number"
       ],
       "row_count_estimate": 31559,
-      "last_modified": "Sun, 06 Dec 2026 07:02:57 GMT",
-      "etag": "\"0x8DF5366F51B3384\"",
+      "last_modified": "Mon, 07 Dec 2026 07:02:58 GMT",
+      "etag": "\"0x8DF543020568F37\"",
       "purpose": "Weekly roster, position and stable player-ID crosswalk"
     },
     "stats_player_week_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:07.038675+00:00",
+      "checked_utc": "2026-12-08T01:08:42.895281+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:07.038675+00:00",
-      "bytes": 609005,
+      "last_successful_utc": "2026-12-08T01:08:42.895281+00:00",
+      "bytes": 637753,
       "columns": [
         "player_id",
         "player_name",
@@ -686,17 +686,17 @@
         "fantasy_points",
         "fantasy_points_ppr"
       ],
-      "row_count_estimate": 12511,
-      "last_modified": "Sun, 06 Dec 2026 17:48:40 GMT",
-      "etag": "\"0x8DF53C1298FD519\"",
+      "row_count_estimate": 13318,
+      "last_modified": "Mon, 07 Dec 2026 22:45:24 GMT",
+      "etag": "\"0x8DF54B3C83615A9\"",
       "purpose": "Weekly player production and opportunity"
     },
     "injuries_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:07.089535+00:00",
+      "checked_utc": "2026-12-08T01:08:43.060145+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:07.089535+00:00",
+      "last_successful_utc": "2026-12-08T01:08:43.060145+00:00",
       "bytes": 77839,
       "columns": [
         "season",
@@ -717,17 +717,17 @@
         "practice_status"
       ],
       "row_count_estimate": 4182,
-      "last_modified": "Sun, 06 Dec 2026 07:01:07 GMT",
-      "etag": "\"0x8DF5366B38AD0A4\"",
+      "last_modified": "Mon, 07 Dec 2026 07:01:02 GMT",
+      "etag": "\"0x8DF542FDB463854\"",
       "purpose": "Weekly injury and practice availability"
     },
     "ngs_passing.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.parquet",
-      "checked_utc": "2026-12-06T19:47:07.273147+00:00",
+      "checked_utc": "2026-12-08T01:08:43.119631+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:07.273147+00:00",
-      "bytes": 771273,
+      "last_successful_utc": "2026-12-08T01:08:43.119631+00:00",
+      "bytes": 774111,
       "columns": [
         "season",
         "season_type",
@@ -759,18 +759,18 @@
         "player_jersey_number",
         "player_short_name"
       ],
-      "row_count_estimate": 6332,
-      "last_modified": "Sun, 06 Dec 2026 16:19:32 GMT",
-      "etag": "\"0x8DF53B4B64CDFDA\"",
+      "row_count_estimate": 6357,
+      "last_modified": "Mon, 07 Dec 2026 20:43:05 GMT",
+      "etag": "\"0x8DF54A2B193FD48\"",
       "purpose": "NFL Next Gen Stats quarterback tracking and passing efficiency"
     },
     "ngs_receiving.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.parquet",
-      "checked_utc": "2026-12-06T19:47:07.401569+00:00",
+      "checked_utc": "2026-12-08T01:08:43.286454+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:07.401569+00:00",
-      "bytes": 1186080,
+      "last_successful_utc": "2026-12-08T01:08:43.286454+00:00",
+      "bytes": 1190778,
       "columns": [
         "season",
         "season_type",
@@ -796,18 +796,18 @@
         "player_jersey_number",
         "player_short_name"
       ],
-      "row_count_estimate": 15665,
-      "last_modified": "Sun, 06 Dec 2026 16:19:47 GMT",
-      "etag": "\"0x8DF53B4BF2E84D2\"",
+      "row_count_estimate": 15729,
+      "last_modified": "Mon, 07 Dec 2026 20:43:18 GMT",
+      "etag": "\"0x8DF54A2B9689F78\"",
       "purpose": "NFL Next Gen Stats receiver separation, cushion and YAC"
     },
     "ngs_rushing.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.parquet",
-      "checked_utc": "2026-12-06T19:47:07.559675+00:00",
+      "checked_utc": "2026-12-08T01:08:43.452173+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:07.559675+00:00",
-      "bytes": 408376,
+      "last_successful_utc": "2026-12-08T01:08:43.452173+00:00",
+      "bytes": 409951,
       "columns": [
         "season",
         "season_type",
@@ -832,20 +832,18 @@
         "rush_yards_over_expected_per_att",
         "rush_pct_over_expected"
       ],
-      "row_count_estimate": 6465,
-      "last_modified": "Sun, 06 Dec 2026 16:19:40 GMT",
-      "etag": "\"0x8DF53B4BAAA101A\"",
+      "row_count_estimate": 6490,
+      "last_modified": "Mon, 07 Dec 2026 20:43:11 GMT",
+      "etag": "\"0x8DF54A2B568012A\"",
       "purpose": "NFL Next Gen Stats rushing efficiency and yards over expected"
     },
     "ftn_charting_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:07.702938+00:00",
+      "checked_utc": "2026-12-08T01:08:43.616697+00:00",
       "status": "available",
-      "unchanged": true,
-      "last_successful_utc": "2026-12-05T19:48:23.229584+00:00",
+      "unchanged": false,
+      "last_successful_utc": "2026-12-08T01:08:43.616697+00:00",
       "bytes": 368359,
-      "last_modified": "Sat, 05 Dec 2026 18:00:48 GMT",
-      "etag": "\"0x8DF52F9B15F22F9\"",
       "columns": [
         "ftn_game_id",
         "nflverse_game_id",
@@ -878,15 +876,19 @@
         "date_pulled"
       ],
       "row_count_estimate": 30484,
+      "last_modified": "Mon, 07 Dec 2026 18:00:52 GMT",
+      "etag": "\"0x8DF548C08738BBB\"",
       "purpose": "FTN charted play concepts, personnel, formations, motion, play action and pressure"
     },
     "pfr_advstats_week_pass_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:07.858083+00:00",
+      "checked_utc": "2026-12-08T01:08:43.770148+00:00",
       "status": "available",
-      "unchanged": false,
+      "unchanged": true,
       "last_successful_utc": "2026-12-06T19:47:07.858083+00:00",
       "bytes": 23182,
+      "last_modified": "Sun, 06 Dec 2026 12:01:06 GMT",
+      "etag": "\"0x8DF53909C15996B\"",
       "columns": [
         "game_id",
         "pfr_game_id",
@@ -914,17 +916,17 @@
         "def_times_hitqb"
       ],
       "row_count_estimate": 420,
-      "last_modified": "Sun, 06 Dec 2026 12:01:06 GMT",
-      "etag": "\"0x8DF53909C15996B\"",
       "purpose": "PFR weekly quarterback passing, pressure, drop and accuracy context"
     },
     "pfr_advstats_week_rush_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:07.994899+00:00",
+      "checked_utc": "2026-12-08T01:08:43.921047+00:00",
       "status": "available",
-      "unchanged": false,
+      "unchanged": true,
       "last_successful_utc": "2026-12-06T19:47:07.994899+00:00",
       "bytes": 31662,
+      "last_modified": "Sun, 06 Dec 2026 12:01:10 GMT",
+      "etag": "\"0x8DF53909E380CFF\"",
       "columns": [
         "game_id",
         "pfr_game_id",
@@ -944,17 +946,17 @@
         "receiving_broken_tackles"
       ],
       "row_count_estimate": 1445,
-      "last_modified": "Sun, 06 Dec 2026 12:01:10 GMT",
-      "etag": "\"0x8DF53909E380CFF\"",
       "purpose": "PFR weekly rushing efficiency and contact context"
     },
     "pfr_advstats_week_rec_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:08.128237+00:00",
+      "checked_utc": "2026-12-08T01:08:44.089000+00:00",
       "status": "available",
-      "unchanged": false,
+      "unchanged": true,
       "last_successful_utc": "2026-12-06T19:47:08.128237+00:00",
       "bytes": 39373,
+      "last_modified": "Sun, 06 Dec 2026 12:01:13 GMT",
+      "etag": "\"0x8DF53909FE5849E\"",
       "columns": [
         "game_id",
         "pfr_game_id",
@@ -975,17 +977,17 @@
         "receiving_rat"
       ],
       "row_count_estimate": 2877,
-      "last_modified": "Sun, 06 Dec 2026 12:01:13 GMT",
-      "etag": "\"0x8DF53909FE5849E\"",
       "purpose": "PFR weekly receiving, target and drop context"
     },
     "pfr_advstats_week_def_2026.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.parquet",
-      "checked_utc": "2026-12-06T19:47:08.270480+00:00",
+      "checked_utc": "2026-12-08T01:08:44.272629+00:00",
       "status": "available",
-      "unchanged": false,
+      "unchanged": true,
       "last_successful_utc": "2026-12-06T19:47:08.270480+00:00",
       "bytes": 111964,
+      "last_modified": "Sun, 06 Dec 2026 12:01:16 GMT",
+      "etag": "\"0x8DF5390A1C4CC98\"",
       "columns": [
         "game_id",
         "pfr_game_id",
@@ -1018,17 +1020,15 @@
         "def_missed_tackle_pct"
       ],
       "row_count_estimate": 5079,
-      "last_modified": "Sun, 06 Dec 2026 12:01:16 GMT",
-      "etag": "\"0x8DF5390A1C4CC98\"",
       "purpose": "PFR weekly defensive player and pressure context"
     },
     "espn_qbr_week_level.parquet": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/espn_data/qbr_week_level.parquet",
-      "checked_utc": "2026-12-06T19:47:08.420953+00:00",
+      "checked_utc": "2026-12-08T01:08:44.438303+00:00",
       "status": "available",
       "unchanged": false,
-      "last_successful_utc": "2026-12-06T19:47:08.420953+00:00",
-      "bytes": 306610,
+      "last_successful_utc": "2026-12-08T01:08:44.438303+00:00",
+      "bytes": 307663,
       "columns": [
         "season",
         "season_type",
@@ -1061,9 +1061,9 @@
         "week_num",
         "qualified"
       ],
-      "row_count_estimate": 11068,
-      "last_modified": "Sun, 06 Dec 2026 17:52:27 GMT",
-      "etag": "\"0x8DF53C1B11ECFC1\"",
+      "row_count_estimate": 11092,
+      "last_modified": "Mon, 07 Dec 2026 22:51:09 GMT",
+      "etag": "\"0x8DF54B495E92CF7\"",
       "purpose": "ESPN weekly Total QBR as an independent quarterback-performance cross-check"
     },
     "pbp_participation_2026.parquet": {

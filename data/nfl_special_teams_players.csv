@@ -1,88 +1,90 @@
 team,role,player,field_goals,field_goals_over_expected,extra_points,punts,punt_gross_avg,inside_20,returns,return_avg,return_long,returns_20_plus,return_touchdowns,fumbles_lost
-ARI,Kicker,C.Ryland,23/25,1.1205556217482808,19/20,,,,,,,,,
-ATL,Kicker,J.Moody,2/2,0.06727828746177367,3/3,,,,,,,,,
-ATL,Kicker,N.Folk,13/18,-2.483221732396043,17/18,,,,,,,,,
-BAL,Kicker,J.Moody,1/1,0.31000000000000005,1/1,,,,,,,,,
-BAL,Kicker,R.Patterson,6/7,-0.603359942809484,8/8,,,,,,,,,
-BAL,Kicker,T.Loop,13/17,-1.2405000198578193,18/18,,,,,,,,,
-BUF,Kicker,T.Bass,26/27,2.9709452321378897,30/32,,,,,,,,,
-CAR,Kicker,R.Fitzgerald,18/20,1.0215834624091507,26/31,,,,,,,,,
-CHI,Kicker,C.Santos,18/22,-0.749972199054767,33/34,,,,,,,,,
-CIN,Kicker,E.McPherson,17/18,2.1387235394574855,36/37,,,,,,,,,
-CLE,Kicker,A.Szmyt,23/26,0.7528877238968974,16/17,,,,,,,,,
-DAL,Kicker,B.Aubrey,21/27,-1.0847773938599623,36/38,,,,,,,,,
-DEN,Kicker,W.Lutz,18/22,-0.7040009531752673,21/21,,,,,,,,,
-DET,Kicker,J.Bates,19/21,0.8248329957504268,36/37,,,,,,,,,
-GB,Kicker,T.Smack,17/23,-2.3940009531752686,22/25,,,,,,,,,
-HOU,Kicker,K.Fairbairn,24/26,2.651193852019542,29/29,,,,,,,,,
-IND,Kicker,S.Shrader,27/31,2.131970292704235,22/23,,,,,,,,,
-JAX,Kicker,C.Little,25/27,2.2932773342865076,33/34,,,,,,,,,
-KC,Kicker,H.Butker,15/23,-3.726084435442232,32/33,,,,,,,,,
-KC,Kicker,J.Tucker,3/4,-0.543111322927837,0/0,,,,,,,,,
-LA,Kicker,B.Grupe,1/1,0.19480519480519476,0/0,,,,,,,,,
-LA,Kicker,B.McManus,10/11,0.1758608364112959,17/17,,,,,,,,,
+ARI,Kicker,C.Ryland,27/29,1.3215821477459428,22/23,,,,,,,,,
+ATL,Kicker,J.Moody,3/3,0.2513138818412468,4/4,,,,,,,,,
+ATL,Kicker,N.Folk,13/18,-2.531611020596319,17/18,,,,,,,,,
+BAL,Kicker,J.Moody,1/1,0.3106796116504854,1/1,,,,,,,,,
+BAL,Kicker,R.Patterson,6/7,-0.6250906125407756,8/8,,,,,,,,,
+BAL,Kicker,T.Loop,13/17,-1.2827291617548227,18/18,,,,,,,,,
+BUF,Kicker,T.Bass,27/28,3.09257170706989,33/35,,,,,,,,,
+CAR,Kicker,R.Fitzgerald,19/21,0.9994835964909186,26/31,,,,,,,,,
+CHI,Kicker,C.Santos,20/25,-1.401069140007813,36/37,,,,,,,,,
+CIN,Kicker,E.McPherson,18/19,2.142559038908848,37/38,,,,,,,,,
+CLE,Kicker,A.Szmyt,25/28,0.7290812592152065,19/20,,,,,,,,,
+DAL,Kicker,B.Aubrey,21/27,-1.136438733606166,36/38,,,,,,,,,
+DEN,Kicker,W.Lutz,20/24,-0.27335076378454204,26/26,,,,,,,,,
+DET,Kicker,J.Bates,21/24,0.12963399571393808,38/39,,,,,,,,,
+GB,Kicker,T.Smack,21/27,-1.900873399325068,25/28,,,,,,,,,
+HOU,Kicker,K.Fairbairn,25/28,1.9319139128078575,30/30,,,,,,,,,
+IND,Kicker,S.Shrader,27/31,2.060023770396622,22/23,,,,,,,,,
+JAX,Kicker,C.Little,26/28,2.25118895969765,33/35,,,,,,,,,
+KC,Kicker,H.Butker,15/23,-3.7821419397065874,32/33,,,,,,,,,
+KC,Kicker,J.Tucker,3/4,-0.5591699891264952,0/0,,,,,,,,,
+LA,Kicker,B.Grupe,1/1,0.18951612903225812,0/0,,,,,,,,,
+LA,Kicker,B.McManus,10/11,0.13297390358825645,17/17,,,,,,,,,
 LA,Kicker,E.Evans,0/0,,1/1,,,,,,,,,
-LA,Kicker,H.Mevis,5/9,-2.4538905437070575,14/14,,,,,,,,,
-LAC,Kicker,C.Dicker,20/22,0.5361400373327001,16/16,,,,,,,,,
-LV,Kicker,M.Gay,25/27,1.7405556217482818,26/26,,,,,,,,,
-MIA,Kicker,D.Carlson,5/5,0.7209174311926603,0/0,,,,,,,,,
-MIA,Kicker,R.Patterson,7/9,-1.0985547480042896,5/6,,,,,,,,,
-MIA,Kicker,Z.Gonzalez,6/10,-2.2358330354660634,6/7,,,,,,,,,
-MIN,Kicker,W.Reichard,24/28,1.2711938520195396,18/18,,,,,,,,,
-NE,Kicker,A.Borregales,11/14,-1.4468608761269302,29/30,,,,,,,,,
-NO,Kicker,C.Smyth,7/9,-0.2694721791969501,5/5,,,,,,,,,
-NO,Kicker,D.Carlson,8/12,-1.5006382302712566,16/18,,,,,,,,,
-NYG,Kicker,D.Zvada,22/29,-2.0174991063981906,22/22,,,,,,,,,
-NYJ,Kicker,J.Sanders,30/34,0.8051121966718284,18/19,,,,,,,,,
-PHI,Kicker,J.Elliott,13/14,1.8197486000238303,21/21,,,,,,,,,
-PIT,Kicker,C.Boswell,24/29,-0.36308352198260607,21/21,,,,,,,,,
-SEA,Kicker,J.Myers,17/20,-0.20880614798046082,23/25,,,,,,,,,
-SF,Kicker,E.Pineiro,10/14,-1.7097207990785943,38/42,,,,,,,,,
-TB,Kicker,C.McLaughlin,22/24,1.4784721394813118,23/23,,,,,,,,,
-TEN,Kicker,J.Slye,20/22,1.250027800945233,19/19,,,,,,,,,
-WAS,Kicker,D.Stevens,24/28,0.5573060884070031,19/22,,,,,,,,,
-ARI,Punter,B.Gillikin,,,,56.0,44.482142857142854,22.0,,,,,,
-ATL,Punter,J.Bailey,,,,41.0,48.65853658536585,17.0,,,,,,
+LA,Kicker,H.Mevis,5/9,-2.490425861346978,14/14,,,,,,,,,
+LAC,Kicker,C.Dicker,24/26,1.0328144958951597,16/16,,,,,,,,,
+LV,Kicker,M.Gay,25/27,1.6607286128011758,26/26,,,,,,,,,
+MIA,Kicker,D.Carlson,6/6,0.9035719815467118,1/1,,,,,,,,,
+MIA,Kicker,R.Patterson,7/9,-1.1248948718580323,5/6,,,,,,,,,
+MIA,Kicker,Z.Gonzalez,6/10,-2.254653789715565,6/7,,,,,,,,,
+MIN,Kicker,W.Reichard,27/32,0.8111419115551222,21/21,,,,,,,,,
+NE,Kicker,A.Borregales,15/18,-0.9325552384605373,31/32,,,,,,,,,
+NO,Kicker,C.Smyth,9/11,-0.22375491331107078,7/7,,,,,,,,,
+NO,Kicker,D.Carlson,8/12,-1.5121310837963673,16/18,,,,,,,,,
+NYG,Kicker,D.Zvada,23/30,-2.0437421043926847,24/25,,,,,,,,,
+NYJ,Kicker,J.Sanders,30/34,0.7163629533706057,18/19,,,,,,,,,
+PHI,Kicker,J.Elliott,14/15,1.8140903380639521,26/26,,,,,,,,,
+PIT,Kicker,C.Boswell,26/31,-0.37633367584287925,22/22,,,,,,,,,
+SEA,Kicker,J.Myers,17/20,-0.27374224515002865,23/25,,,,,,,,,
+SF,Kicker,E.Pineiro,12/16,-1.6683163134243806,41/46,,,,,,,,,
+TB,Kicker,C.McLaughlin,24/26,1.7884469890244503,25/25,,,,,,,,,
+TEN,Kicker,J.Slye,22/24,1.2507974783321671,22/22,,,,,,,,,
+WAS,Kicker,D.Stevens,26/30,0.8725481829986208,21/24,,,,,,,,,
+ARI,Punter,B.Gillikin,,,,57.0,44.6140350877193,22.0,,,,,,
+ATL,Punter,J.Bailey,,,,49.0,48.46938775510204,17.0,,,,,,
 BAL,Punter,R.Eckley,,,,52.0,47.40384615384615,22.0,,,,,,
-BUF,Punter,T.Doman,,,,27.0,47.22222222222222,12.0,,,,,,
-CAR,Punter,S.Martin,,,,39.0,47.35897435897436,20.0,,,,,,
-CHI,Punter,T.Taylor,,,,31.0,47.83870967741935,13.0,,,,,,
-CIN,Punter,R.Rehkow,,,,33.0,47.666666666666664,17.0,,,,,,
-CLE,Punter,C.Bojorquez,,,,54.0,48.907407407407405,19.0,,,,,,
+BUF,Punter,T.Doman,,,,29.0,47.3448275862069,12.0,,,,,,
+CAR,Punter,S.Martin,,,,44.0,47.63636363636363,25.0,,,,,,
+CHI,Punter,T.Taylor,,,,39.0,47.30769230769231,17.0,,,,,,
+CIN,Punter,R.Rehkow,,,,40.0,47.075,22.0,,,,,,
+CLE,Punter,C.Bojorquez,,,,59.0,48.66101694915254,20.0,,,,,,
 DAL,Punter,B.Anger,,,,30.0,45.6,15.0,,,,,,
 DEN,Punter,J.Crawshaw,,,,55.0,47.74545454545454,24.0,,,,,,
-DET,Punter,J.Fox,,,,35.0,48.34285714285714,17.0,,,,,,
-GB,Punter,D.Whelan,,,,43.0,49.674418604651166,17.0,,,,,,
-HOU,Punter,K.Kroeger,,,,45.0,46.86666666666667,13.0,,,,,,
+DET,Punter,J.Fox,,,,42.0,47.404761904761905,22.0,,,,,,
+GB,Punter,D.Whelan,,,,46.0,49.47826086956522,19.0,,,,,,
+HOU,Punter,K.Kroeger,,,,48.0,46.770833333333336,14.0,,,,,,
 IND,Punter,R.Sanchez,,,,44.0,48.20454545454545,16.0,,,,,,
-JAX,Punter,L.Cooke,,,,34.0,48.26470588235294,13.0,,,,,,
+JAX,Punter,L.Cooke,,,,40.0,47.775,13.0,,,,,,
 KC,Punter,M.Araiza,,,,43.0,49.627906976744185,14.0,,,,,,
 LA,Punter,E.Evans,,,,39.0,48.717948717948715,12.0,,,,,,
-LAC,Punter,J.Scott,,,,47.0,45.787234042553195,16.0,,,,,,
+LAC,Punter,J.Scott,,,,48.0,46.1875,17.0,,,,,,
 LV,Punter,A.Cole,,,,46.0,50.34782608695652,18.0,,,,,,
 MIA,Punter,B.Pinion,,,,30.0,44.6,9.0,,,,,,
-MIA,Punter,J.Browning,,,,11.0,46.54545454545455,1.0,,,,,,
-MIN,Punter,B.Thorson,,,,33.0,48.06060606060606,18.0,,,,,,
+MIA,Punter,J.Browning,,,,17.0,48.294117647058826,2.0,,,,,,
+MIN,Punter,B.Thorson,,,,34.0,48.0,19.0,,,,,,
 MIN,Punter,J.Hekker,,,,12.0,43.583333333333336,2.0,,,,,,
-NE,Punter,M.Wishnowsky,,,,43.0,46.348837209302324,20.0,,,,,,
-NO,Punter,R.Wright,,,,40.0,45.95,14.0,,,,,,
-NYG,Punter,J.Stout,,,,46.0,51.0,22.0,,,,,,
+NE,Punter,M.Wishnowsky,,,,45.0,46.06666666666667,22.0,,,,,,
+NO,Punter,R.Wright,,,,44.0,46.34090909090909,16.0,,,,,,
+NYG,Punter,J.Stout,,,,48.0,51.125,23.0,,,,,,
 NYJ,Punter,A.McNamara,,,,44.0,47.15909090909091,14.0,,,,,,
-PHI,Punter,B.Mann,,,,56.0,49.17857142857143,24.0,,,,,,
-PIT,Punter,C.Johnston,,,,48.0,47.4375,20.0,,,,,,
+PHI,Punter,B.Mann,,,,59.0,49.50847457627118,26.0,,,,,,
+PIT,Punter,C.Johnston,,,,51.0,47.431372549019606,23.0,,,,,,
 SEA,Punter,M.Dickson,,,,46.0,46.04347826086956,19.0,,,,,,
-SF,Punter,C.Waitman,,,,34.0,47.5,15.0,,,,,,
+SF,Punter,C.Waitman,,,,36.0,47.69444444444444,15.0,,,,,,
 TB,Punter,R.Dixon,,,,48.0,45.354166666666664,15.0,,,,,,
 TEN,Punter,J.Slye,,,,1.0,42.0,1.0,,,,,,
-TEN,Punter,T.Morstead,,,,8.0,45.125,3.0,,,,,,
+TEN,Punter,T.Morstead,,,,13.0,45.92307692307692,4.0,,,,,,
 TEN,Punter,T.Townsend,,,,30.0,49.166666666666664,10.0,,,,,,
-WAS,Punter,T.Way,,,,48.0,48.458333333333336,17.0,,,,,,
+WAS,Punter,T.Way,,,,54.0,47.888888888888886,20.0,,,,,,
 ARI,Kickoff returner,D.Duvernay,,,,,,,28.0,25.642857142857142,40.0,24.0,1.0,1.0
 ARI,Kickoff returner,H.Wallace,,,,,,,2.0,25.5,32.0,1.0,0.0,0.0
 ARI,Kickoff returner,J.Brooks,,,,,,,19.0,26.263157894736842,37.0,19.0,0.0,0.0
+ARI,Kickoff returner,J.Ford,,,,,,,2.0,15.5,16.0,0.0,0.0,0.0
+ARI,Kickoff returner,K.Williams,,,,,,,4.0,24.5,32.0,3.0,0.0,0.0
 ARI,Kickoff returner,M.Melton,,,,,,,6.0,34.666666666666664,47.0,6.0,0.0,0.0
 ATL,Kickoff returner,Br.Robinson,,,,,,,7.0,27.571428571428573,40.0,6.0,0.0,0.0
-ATL,Kickoff returner,K.Herbert,,,,,,,15.0,27.933333333333334,39.0,15.0,0.0,0.0
+ATL,Kickoff returner,K.Herbert,,,,,,,20.0,26.7,39.0,20.0,0.0,0.0
 ATL,Kickoff returner,O.Zaccheaus,,,,,,,15.0,21.733333333333334,37.0,10.0,0.0,0.0
 ATL,Kickoff returner,Z.Branch,,,,,,,14.0,25.714285714285715,61.0,11.0,0.0,1.0
 BAL,Kickoff returner,C.Moore,,,,,,,12.0,25.916666666666668,42.0,11.0,0.0,0.0
@@ -90,22 +92,23 @@ BAL,Kickoff returner,D.Walker,,,,,,,12.0,27.5,86.0,10.0,1.0,0.0
 BAL,Kickoff returner,J.Hill,,,,,,,2.0,22.5,26.0,1.0,0.0,0.0
 BAL,Kickoff returner,L.Wester,,,,,,,15.0,25.266666666666666,38.0,14.0,0.0,1.0
 BAL,Kickoff returner,R.Ali,,,,,,,16.0,26.1875,59.0,14.0,0.0,0.0
-BUF,Kickoff returner,G.Dortch,,,,,,,25.0,27.96,58.0,22.0,0.0,0.0
+BUF,Kickoff returner,G.Dortch,,,,,,,27.0,27.88888888888889,58.0,24.0,0.0,0.0
 BUF,Kickoff returner,K.Shakir,,,,,,,1.0,11.0,11.0,0.0,0.0,0.0
-BUF,Kickoff returner,R.Davis,,,,,,,16.0,28.875,70.0,15.0,0.0,0.0
+BUF,Kickoff returner,R.Davis,,,,,,,18.0,28.333333333333332,70.0,17.0,0.0,0.0
 CAR,Kickoff returner,A.Tyus,,,,,,,30.0,25.633333333333333,37.0,26.0,0.0,0.0
 CAR,Kickoff returner,D.Moore,,,,,,,8.0,21.0,30.0,6.0,0.0,0.0
 CAR,Kickoff returner,J.Metchie,,,,,,,2.0,26.5,27.0,2.0,0.0,0.0
 CAR,Kickoff returner,Ji.Horn,,,,,,,5.0,20.2,26.0,3.0,0.0,0.0
-CAR,Kickoff returner,T.Etienne,,,,,,,6.0,26.666666666666668,36.0,6.0,0.0,0.0
+CAR,Kickoff returner,T.Etienne,,,,,,,12.0,27.0,36.0,12.0,0.0,0.0
 CAR,Kickoff returner,X.Legette,,,,,,,2.0,26.0,29.0,2.0,0.0,0.0
 CHI,Kickoff returner,J.Blackwell,,,,,,,5.0,21.2,23.0,5.0,0.0,0.0
-CHI,Kickoff returner,Z.Thomas,,,,,,,34.0,25.558823529411764,61.0,29.0,0.0,0.0
-CIN,Kickoff returner,D.Meyers,,,,,,,39.0,26.025641025641026,81.0,35.0,0.0,0.0
+CHI,Kickoff returner,R.Johnson,,,,,,,1.0,20.0,20.0,1.0,0.0,0.0
+CHI,Kickoff returner,Z.Thomas,,,,,,,36.0,25.194444444444443,61.0,30.0,0.0,0.0
+CIN,Kickoff returner,D.Meyers,,,,,,,44.0,25.65909090909091,81.0,40.0,0.0,0.0
 CIN,Kickoff returner,K.Williams,,,,,,,5.0,26.2,34.0,4.0,0.0,0.0
 CIN,Kickoff returner,S.Perine,,,,,,,2.0,24.0,26.0,2.0,0.0,0.0
 CIN,Kickoff returner,T.Brooks,,,,,,,5.0,24.4,27.0,5.0,0.0,0.0
-CLE,Kickoff returner,D.Sampson,,,,,,,4.0,28.25,37.0,4.0,0.0,0.0
+CLE,Kickoff returner,D.Sampson,,,,,,,5.0,28.6,37.0,5.0,0.0,0.0
 CLE,Kickoff returner,I.Bond,,,,,,,10.0,25.9,30.0,10.0,0.0,0.0
 CLE,Kickoff returner,J.McLaughlin,,,,,,,5.0,23.4,29.0,4.0,0.0,0.0
 CLE,Kickoff returner,M.Corley,,,,,,,21.0,24.80952380952381,34.0,19.0,0.0,2.0
@@ -119,11 +122,11 @@ DAL,Kickoff returner,T.Goodson,,,,,,,10.0,26.8,45.0,10.0,0.0,0.0
 DEN,Kickoff returner,C.Schrader,,,,,,,6.0,23.166666666666668,27.0,5.0,0.0,0.0
 DEN,Kickoff returner,J.Coleman,,,,,,,1.0,27.0,27.0,1.0,0.0,0.0
 DEN,Kickoff returner,K.Katsis,,,,,,,4.0,26.75,31.0,4.0,0.0,0.0
-DEN,Kickoff returner,M.Mims,,,,,,,10.0,25.3,39.0,9.0,0.0,0.0
+DEN,Kickoff returner,M.Mims,,,,,,,11.0,24.363636363636363,39.0,9.0,0.0,0.0
 DEN,Kickoff returner,R.Harvey,,,,,,,6.0,29.166666666666668,37.0,6.0,0.0,0.0
 DEN,Kickoff returner,S.Fresch,,,,,,,6.0,25.5,41.0,5.0,0.0,0.0
 DEN,Kickoff returner,T.Badie,,,,,,,8.0,24.875,38.0,6.0,0.0,0.0
-DET,Kickoff returner,D.Carter,,,,,,,6.0,23.166666666666668,28.0,5.0,0.0,0.0
+DET,Kickoff returner,D.Carter,,,,,,,8.0,23.875,28.0,7.0,0.0,0.0
 DET,Kickoff returner,J.Saylors,,,,,,,21.0,26.952380952380953,44.0,19.0,0.0,0.0
 DET,Kickoff returner,J.Small,,,,,,,2.0,26.0,27.0,2.0,0.0,0.0
 DET,Kickoff returner,K.Dorsey,,,,,,,1.0,27.0,27.0,1.0,0.0,0.0
@@ -132,7 +135,7 @@ GB,Kickoff returner,B.Melton,,,,,,,17.0,25.352941176470587,59.0,13.0,0.0,0.0
 GB,Kickoff returner,C.Owen,,,,,,,4.0,26.25,31.0,3.0,0.0,1.0
 GB,Kickoff returner,J.Sturdivant,,,,,,,6.0,25.166666666666668,27.0,6.0,0.0,1.0
 GB,Kickoff returner,K.Johnson,,,,,,,2.0,26.0,27.0,2.0,0.0,0.0
-GB,Kickoff returner,S.Moore,,,,,,,16.0,25.0625,43.0,13.0,0.0,0.0
+GB,Kickoff returner,S.Moore,,,,,,,20.0,25.2,43.0,17.0,0.0,0.0
 GB,Kickoff returner,S.Williams,,,,,,,1.0,22.0,22.0,1.0,0.0,0.0
 HOU,Kickoff returner,J.Noel,,,,,,,14.0,26.357142857142858,53.0,12.0,0.0,0.0
 HOU,Kickoff returner,N.Remigio,,,,,,,9.0,25.666666666666668,33.0,7.0,0.0,0.0
@@ -143,7 +146,8 @@ IND,Kickoff returner,A.Dulin,,,,,,,11.0,24.727272727272727,33.0,7.0,0.0,0.0
 IND,Kickoff returner,A.Gould,,,,,,,11.0,28.181818181818183,54.0,11.0,0.0,0.0
 IND,Kickoff returner,D.Burks,,,,,,,6.0,20.0,29.0,4.0,0.0,0.0
 IND,Kickoff returner,S.McGowan,,,,,,,29.0,29.20689655172414,66.0,28.0,0.0,0.0
-JAX,Kickoff returner,A.Abdullah,,,,,,,19.0,28.894736842105264,53.0,18.0,0.0,0.0
+JAX,Kickoff returner,A.Abdullah,,,,,,,20.0,28.6,53.0,19.0,0.0,0.0
+JAX,Kickoff returner,A.Huzzie,,,,,,,3.0,21.0,23.0,2.0,0.0,1.0
 JAX,Kickoff returner,A.Trammell,,,,,,,3.0,31.333333333333332,38.0,3.0,0.0,0.0
 JAX,Kickoff returner,J.Cameron,,,,,,,18.0,26.0,46.0,15.0,0.0,0.0
 KC,Kickoff returner,B.Smith,,,,,,,5.0,26.6,31.0,5.0,0.0,0.0
@@ -159,52 +163,56 @@ LA,Kickoff returner,D.Connors,,,,,,,1.0,23.0,23.0,1.0,0.0,0.0
 LA,Kickoff returner,J.Whittington,,,,,,,12.0,26.333333333333332,34.0,11.0,0.0,0.0
 LA,Kickoff returner,R.Rivers,,,,,,,7.0,27.0,34.0,7.0,0.0,0.0
 LA,Kickoff returner,X.Smith,,,,,,,7.0,20.571428571428573,29.0,4.0,0.0,0.0
+LAC,Kickoff returner,A.Johnson,,,,,,,1.0,23.0,23.0,1.0,0.0,0.0
 LAC,Kickoff returner,D.Davis,,,,,,,14.0,24.071428571428573,34.0,11.0,0.0,0.0
-LAC,Kickoff returner,K.Lambert-Smith,,,,,,,2.0,21.5,22.0,2.0,0.0,0.0
+LAC,Kickoff returner,K.Lambert-Smith,,,,,,,4.0,21.75,27.0,3.0,0.0,0.0
 LAC,Kickoff returner,K.Mitchell,,,,,,,19.0,22.42105263157895,28.0,14.0,0.0,0.0
 LAC,Kickoff returner,K.Vidal,,,,,,,13.0,25.076923076923077,32.0,11.0,0.0,0.0
 LV,Kickoff returner,D.Laube,,,,,,,34.0,29.735294117647058,95.0,31.0,1.0,1.0
 LV,Kickoff returner,D.Thompkins,,,,,,,3.0,26.666666666666668,32.0,3.0,0.0,0.0
 LV,Kickoff returner,D.Young,,,,,,,12.0,25.5,32.0,11.0,0.0,1.0
-MIA,Kickoff returner,J.Wright,,,,,,,33.0,26.09090909090909,79.0,26.0,0.0,0.0
+MIA,Kickoff returner,J.Reagor,,,,,,,4.0,24.5,31.0,3.0,0.0,0.0
+MIA,Kickoff returner,J.Wright,,,,,,,37.0,25.675675675675677,79.0,29.0,0.0,0.0
 MIA,Kickoff returner,K.Allen,,,,,,,3.0,26.666666666666668,34.0,3.0,0.0,0.0
 MIA,Kickoff returner,K.Coleman,,,,,,,7.0,28.571428571428573,39.0,7.0,0.0,0.0
 MIA,Kickoff returner,M.Washington,,,,,,,10.0,22.5,33.0,7.0,0.0,0.0
 MIA,Kickoff returner,O.Gordon,,,,,,,1.0,20.0,20.0,1.0,0.0,0.0
+MIN,Kickoff returner,C.White,,,,,,,2.0,22.0,24.0,2.0,0.0,0.0
 MIN,Kickoff returner,M.Price,,,,,,,33.0,30.636363636363637,99.0,32.0,1.0,0.0
-NE,Kickoff returner,C.Kiner,,,,,,,24.0,25.333333333333332,37.0,23.0,0.0,0.0
+MIN,Kickoff returner,T.Felton,,,,,,,1.0,24.0,24.0,1.0,0.0,0.0
+NE,Kickoff returner,C.Kiner,,,,,,,25.0,25.32,37.0,24.0,0.0,0.0
 NE,Kickoff returner,K.Williams,,,,,,,18.0,24.0,34.0,16.0,0.0,0.0
-NE,Kickoff returner,L.Larison,,,,,,,3.0,25.333333333333332,27.0,3.0,0.0,0.0
-NO,Kickoff returner,B.Brown,,,,,,,29.0,25.724137931034484,53.0,23.0,0.0,0.0
-NO,Kickoff returner,B.Lance,,,,,,,8.0,21.375,30.0,5.0,0.0,0.0
+NE,Kickoff returner,L.Larison,,,,,,,5.0,30.6,43.0,5.0,0.0,0.0
+NO,Kickoff returner,B.Brown,,,,,,,30.0,25.766666666666666,53.0,24.0,0.0,0.0
+NO,Kickoff returner,B.Lance,,,,,,,15.0,22.533333333333335,32.0,10.0,0.0,1.0
 NO,Kickoff returner,J.Moreno-Cropper,,,,,,,1.0,22.0,22.0,1.0,0.0,0.0
 NO,Kickoff returner,J.Price,,,,,,,10.0,22.8,29.0,8.0,0.0,1.0
 NO,Kickoff returner,K.Miller,,,,,,,2.0,18.5,19.0,0.0,0.0,0.0
 NO,Kickoff returner,Z.White,,,,,,,2.0,24.5,25.0,2.0,0.0,0.0
 NYG,Kickoff returner,B.Berrios,,,,,,,5.0,27.6,30.0,5.0,0.0,0.0
-NYG,Kickoff returner,C.Hood,,,,,,,2.0,32.5,34.0,2.0,0.0,0.0
+NYG,Kickoff returner,C.Hood,,,,,,,4.0,32.0,34.0,4.0,0.0,0.0
 NYG,Kickoff returner,C.Jones,,,,,,,14.0,23.785714285714285,36.0,10.0,0.0,1.0
 NYG,Kickoff returner,D.Banks,,,,,,,2.0,18.5,19.0,0.0,0.0,0.0
 NYG,Kickoff returner,D.Singletary,,,,,,,1.0,22.0,22.0,1.0,0.0,0.0
-NYG,Kickoff returner,G.Desrosiers,,,,,,,4.0,26.5,32.0,4.0,0.0,0.0
+NYG,Kickoff returner,G.Desrosiers,,,,,,,5.0,25.6,32.0,5.0,0.0,0.0
 NYG,Kickoff returner,T.Tracy,,,,,,,9.0,28.88888888888889,55.0,9.0,0.0,0.0
-NYG,Kickoff returner,X.Gipson,,,,,,,7.0,29.0,42.0,7.0,0.0,0.0
+NYG,Kickoff returner,X.Gipson,,,,,,,11.0,28.0,42.0,11.0,0.0,0.0
 NYJ,Kickoff returner,I.Davis,,,,,,,7.0,34.142857142857146,93.0,7.0,0.0,0.0
 NYJ,Kickoff returner,I.Williams,,,,,,,15.0,26.533333333333335,41.0,15.0,0.0,0.0
 NYJ,Kickoff returner,J.Pritchett,,,,,,,1.0,27.0,27.0,1.0,0.0,0.0
 NYJ,Kickoff returner,K.Nwangwu,,,,,,,17.0,24.470588235294116,32.0,16.0,0.0,0.0
 NYJ,Kickoff returner,M.McClain,,,,,,,1.0,28.0,28.0,1.0,0.0,0.0
-PHI,Kickoff returner,B.Covey,,,,,,,15.0,22.933333333333334,55.0,9.0,0.0,0.0
+PHI,Kickoff returner,B.Covey,,,,,,,19.0,23.789473684210527,55.0,13.0,0.0,0.0
 PHI,Kickoff returner,D.Cooper,,,,,,,2.0,19.0,22.0,1.0,0.0,0.0
 PHI,Kickoff returner,D.Pierce,,,,,,,3.0,20.333333333333332,24.0,2.0,0.0,0.0
 PHI,Kickoff returner,E.Mitchell,,,,,,,3.0,9.0,16.0,0.0,0.0,0.0
 PHI,Kickoff returner,J.Blue,,,,,,,13.0,22.384615384615383,34.0,11.0,0.0,1.0
 PHI,Kickoff returner,T.Bigsby,,,,,,,2.0,25.0,29.0,2.0,0.0,0.0
-PHI,Kickoff returner,W.Shipley,,,,,,,9.0,23.22222222222222,29.0,7.0,0.0,0.0
+PHI,Kickoff returner,W.Shipley,,,,,,,12.0,23.583333333333332,30.0,9.0,0.0,0.0
 PIT,Kickoff returner,E.Heidenreich,,,,,,,3.0,24.333333333333332,26.0,3.0,0.0,0.0
 PIT,Kickoff returner,K.Wetjen,,,,,,,33.0,24.393939393939394,35.0,30.0,0.0,0.0
 PIT,Kickoff returner,L.Nichols,,,,,,,8.0,22.5,25.0,7.0,0.0,0.0
-PIT,Kickoff returner,M.Hurleman,,,,,,,3.0,18.0,25.0,2.0,0.0,0.0
+PIT,Kickoff returner,M.Hurleman,,,,,,,5.0,20.4,27.0,4.0,0.0,0.0
 SEA,Kickoff returner,G.Holani,,,,,,,6.0,24.0,34.0,5.0,0.0,0.0
 SEA,Kickoff returner,J.Price,,,,,,,3.0,32.666666666666664,42.0,3.0,0.0,0.0
 SEA,Kickoff returner,R.Shaheed,,,,,,,22.0,26.454545454545453,39.0,21.0,0.0,0.0
@@ -212,46 +220,49 @@ SEA,Kickoff returner,T.Horton,,,,,,,3.0,29.666666666666668,37.0,3.0,0.0,0.0
 SEA,Kickoff returner,V.Jones,,,,,,,2.0,20.0,21.0,1.0,0.0,0.0
 SF,Kickoff returner,D.Samuel,,,,,,,15.0,25.266666666666666,45.0,11.0,0.0,0.0
 SF,Kickoff returner,J.Cowing,,,,,,,5.0,25.0,28.0,5.0,0.0,0.0
-SF,Kickoff returner,J.James,,,,,,,18.0,25.444444444444443,39.0,15.0,0.0,0.0
+SF,Kickoff returner,J.James,,,,,,,21.0,24.61904761904762,39.0,17.0,0.0,0.0
+SF,Kickoff returner,J.Watkins,,,,,,,2.0,24.5,32.0,1.0,0.0,0.0
 SF,Kickoff returner,K.Black,,,,,,,2.0,32.5,34.0,2.0,0.0,0.0
 TB,Kickoff returner,J.Williams,,,,,,,1.0,47.0,47.0,1.0,0.0,0.0
 TB,Kickoff returner,K.Gainwell,,,,,,,13.0,26.23076923076923,40.0,12.0,0.0,0.0
-TB,Kickoff returner,K.Johnson,,,,,,,16.0,27.0625,48.0,13.0,0.0,0.0
-TB,Kickoff returner,S.Tucker,,,,,,,12.0,23.833333333333332,35.0,12.0,0.0,0.0
+TB,Kickoff returner,K.Johnson,,,,,,,18.0,27.333333333333332,48.0,15.0,0.0,0.0
+TB,Kickoff returner,S.Tucker,,,,,,,15.0,24.933333333333334,36.0,15.0,0.0,0.0
 TB,Kickoff returner,T.Johnson,,,,,,,1.0,25.0,25.0,1.0,0.0,0.0
 TEN,Kickoff returner,C.Dike,,,,,,,49.0,25.06122448979592,40.0,41.0,0.0,2.0
-TEN,Kickoff returner,J.Chestnut,,,,,,,3.0,22.666666666666668,24.0,3.0,0.0,0.0
+TEN,Kickoff returner,J.Chestnut,,,,,,,7.0,24.571428571428573,31.0,7.0,0.0,0.0
 TEN,Kickoff returner,M.Carter,,,,,,,1.0,26.0,26.0,1.0,0.0,0.0
-WAS,Kickoff returner,A.Ekeler,,,,,,,2.0,23.5,25.0,2.0,0.0,0.0
+WAS,Kickoff returner,A.Ekeler,,,,,,,5.0,24.4,33.0,5.0,0.0,0.0
 WAS,Kickoff returner,D.Brown,,,,,,,3.0,27.333333333333332,37.0,3.0,0.0,0.0
 WAS,Kickoff returner,J.Lane,,,,,,,12.0,24.583333333333332,36.0,10.0,0.0,0.0
 WAS,Kickoff returner,L.McCaffrey,,,,,,,16.0,24.375,44.0,13.0,0.0,0.0
-WAS,Kickoff returner,R.White,,,,,,,10.0,26.7,38.0,9.0,0.0,0.0
+WAS,Kickoff returner,R.White,,,,,,,11.0,26.272727272727273,38.0,10.0,0.0,0.0
 ARI,Punt returner,D.Duvernay,,,,,,,9.0,8.777777777777779,14.0,0.0,0.0,0.0
-ATL,Punt returner,O.Zaccheaus,,,,,,,6.0,14.166666666666666,24.0,2.0,0.0,0.0
+ARI,Punt returner,K.Williams,,,,,,,1.0,22.0,22.0,1.0,0.0,0.0
+ATL,Punt returner,O.Zaccheaus,,,,,,,7.0,12.714285714285714,24.0,2.0,0.0,0.0
 ATL,Punt returner,Z.Branch,,,,,,,6.0,13.833333333333334,25.0,1.0,0.0,0.0
 BAL,Punt returner,G.Larvadain,,,,,,,2.0,17.0,27.0,1.0,0.0,0.0
 BAL,Punt returner,L.Wester,,,,,,,11.0,11.181818181818182,24.0,2.0,0.0,0.0
-BUF,Punt returner,G.Dortch,,,,,,,19.0,11.578947368421053,25.0,2.0,0.0,0.0
+BUF,Punt returner,G.Dortch,,,,,,,20.0,11.2,25.0,2.0,0.0,0.0
 CAR,Punt returner,D.Moore,,,,,,,3.0,10.333333333333334,17.0,0.0,0.0,0.0
 CAR,Punt returner,J.Coker,,,,,,,2.0,24.5,36.0,1.0,0.0,0.0
 CAR,Punt returner,Ji.Horn,,,,,,,1.0,17.0,17.0,0.0,0.0,0.0
 CAR,Punt returner,T.Etienne,,,,,,,11.0,12.454545454545455,24.0,3.0,0.0,0.0
-CHI,Punt returner,K.Raymond,,,,,,,16.0,13.1875,26.0,4.0,0.0,0.0
-CIN,Punt returner,D.Meyers,,,,,,,10.0,12.5,31.0,2.0,0.0,0.0
+CHI,Punt returner,K.Raymond,,,,,,,18.0,12.944444444444445,26.0,4.0,0.0,0.0
+CIN,Punt returner,D.Meyers,,,,,,,11.0,12.272727272727273,31.0,2.0,0.0,0.0
 CLE,Punt returner,D.Boston,,,,,,,6.0,9.333333333333334,16.0,0.0,0.0,0.0
 CLE,Punt returner,K.Concepcion,,,,,,,6.0,10.333333333333334,21.0,1.0,0.0,0.0
+CLE,Punt returner,T.Wallace,,,,,,,1.0,11.0,11.0,0.0,0.0,0.0
 DAL,Punt returner,J.Mingo,,,,,,,6.0,11.833333333333334,18.0,0.0,0.0,0.0
 DAL,Punt returner,K.Turpin,,,,,,,13.0,13.692307692307692,33.0,2.0,0.0,0.0
 DEN,Punt returner,K.Abrams-Draine,,,,,,,1.0,3.0,3.0,0.0,0.0,0.0
 DEN,Punt returner,K.Katsis,,,,,,,3.0,13.0,28.0,1.0,0.0,0.0
-DEN,Punt returner,M.Mims,,,,,,,12.0,12.5,26.0,2.0,0.0,0.0
+DEN,Punt returner,M.Mims,,,,,,,14.0,13.0,26.0,2.0,0.0,0.0
 DET,Punt returner,A.St. Brown,,,,,,,2.0,18.0,31.0,1.0,0.0,0.0
-DET,Punt returner,D.Carter,,,,,,,3.0,10.666666666666666,15.0,0.0,0.0,0.0
+DET,Punt returner,D.Carter,,,,,,,6.0,8.666666666666666,15.0,0.0,0.0,0.0
 DET,Punt returner,T.Kennedy,,,,,,,6.0,13.166666666666666,22.0,1.0,0.0,0.0
 GB,Punt returner,C.Owen,,,,,,,3.0,12.0,16.0,0.0,0.0,0.0
 GB,Punt returner,M.Golden,,,,,,,3.0,13.333333333333334,17.0,0.0,0.0,0.0
-GB,Punt returner,S.Moore,,,,,,,10.0,14.4,63.0,1.0,0.0,0.0
+GB,Punt returner,S.Moore,,,,,,,11.0,14.181818181818182,63.0,1.0,0.0,0.0
 HOU,Punt returner,J.Noel,,,,,,,9.0,9.444444444444445,17.0,0.0,0.0,0.0
 HOU,Punt returner,N.Remigio,,,,,,,7.0,12.857142857142858,22.0,2.0,0.0,0.0
 HOU,Punt returner,T.Dell,,,,,,,2.0,7.5,14.0,0.0,0.0,0.0
@@ -259,6 +270,7 @@ HOU,Punt returner,T.Smith,,,,,,,1.0,10.0,10.0,0.0,0.0,0.0
 IND,Punt returner,A.Gould,,,,,,,6.0,14.5,40.0,2.0,0.0,0.0
 IND,Punt returner,J.Downs,,,,,,,1.0,20.0,20.0,1.0,0.0,0.0
 JAX,Punt returner,A.Abdullah,,,,,,,4.0,5.75,7.0,0.0,0.0,0.0
+JAX,Punt returner,A.Huzzie,,,,,,,3.0,6.666666666666667,11.0,0.0,0.0,0.0
 JAX,Punt returner,J.Cameron,,,,,,,1.0,6.0,6.0,0.0,0.0,0.0
 JAX,Punt returner,P.Washington,,,,,,,7.0,7.714285714285714,12.0,0.0,0.0,0.0
 JAX,Punt returner,T.Hunter,,,,,,,1.0,1.0,1.0,0.0,0.0,0.0
@@ -274,23 +286,24 @@ MIA,Punt returner,K.Coleman,,,,,,,2.0,9.0,12.0,0.0,0.0,0.0
 MIA,Punt returner,M.Washington,,,,,,,8.0,14.625,28.0,2.0,0.0,0.0
 MIN,Punt returner,M.Price,,,,,,,14.0,21.071428571428573,86.0,3.0,1.0,0.0
 NE,Punt returner,E.Chism,,,,,,,1.0,18.0,18.0,0.0,0.0,0.0
-NE,Punt returner,M.Jones,,,,,,,18.0,11.277777777777779,26.0,1.0,0.0,0.0
+NE,Punt returner,M.Jones,,,,,,,20.0,11.35,26.0,1.0,0.0,0.0
 NO,Punt returner,B.Brown,,,,,,,21.0,12.0,23.0,5.0,0.0,0.0
-NO,Punt returner,J.Price,,,,,,,1.0,11.0,11.0,0.0,0.0,0.0
+NO,Punt returner,J.Price,,,,,,,2.0,10.0,11.0,0.0,0.0,0.0
 NYG,Punt returner,B.Berrios,,,,,,,2.0,6.0,7.0,0.0,0.0,0.0
 NYG,Punt returner,C.Jones,,,,,,,15.0,10.666666666666666,23.0,1.0,0.0,0.0
-NYG,Punt returner,X.Gipson,,,,,,,3.0,33.0,67.0,2.0,1.0,0.0
+NYG,Punt returner,X.Gipson,,,,,,,5.0,23.4,67.0,2.0,1.0,0.0
 NYJ,Punt returner,I.Davis,,,,,,,6.0,11.666666666666666,19.0,0.0,0.0,0.0
 NYJ,Punt returner,I.Williams,,,,,,,11.0,13.181818181818182,20.0,1.0,0.0,0.0
-PHI,Punt returner,B.Covey,,,,,,,19.0,14.210526315789474,41.0,3.0,0.0,0.0
+PHI,Punt returner,B.Covey,,,,,,,20.0,14.15,41.0,3.0,0.0,0.0
 PHI,Punt returner,C.DeJean,,,,,,,4.0,8.25,13.0,0.0,0.0,0.0
 PIT,Punt returner,K.Wetjen,,,,,,,9.0,9.555555555555555,17.0,0.0,0.0,0.0
-PIT,Punt returner,M.Hurleman,,,,,,,6.0,11.0,15.0,0.0,0.0,0.0
+PIT,Punt returner,M.Hurleman,,,,,,,7.0,11.142857142857142,15.0,0.0,0.0,0.0
 SEA,Punt returner,R.Shaheed,,,,,,,16.0,13.75,32.0,3.0,0.0,0.0
 SEA,Punt returner,T.Horton,,,,,,,4.0,6.75,13.0,0.0,0.0,0.0
-SF,Punt returner,J.Cowing,,,,,,,5.0,5.4,13.0,0.0,0.0,0.0
+SF,Punt returner,J.Cowing,,,,,,,6.0,5.666666666666667,13.0,0.0,0.0,0.0
 TB,Punt returner,T.Johnson,,,,,,,13.0,11.692307692307692,22.0,1.0,0.0,0.0
 TEN,Punt returner,C.Dike,,,,,,,12.0,13.916666666666666,58.0,2.0,0.0,0.0
 WAS,Punt returner,A.Williams,,,,,,,2.0,5.5,9.0,0.0,0.0,0.0
 WAS,Punt returner,J.Lane,,,,,,,7.0,12.0,19.0,0.0,0.0,0.0
 WAS,Punt returner,L.McCaffrey,,,,,,,5.0,11.4,27.0,1.0,0.0,0.0
+WAS,Punt returner,M.Sainristil,,,,,,,1.0,6.0,6.0,0.0,0.0,0.0
