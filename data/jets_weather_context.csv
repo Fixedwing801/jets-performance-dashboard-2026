@@ -115,7 +115,7 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_08_IND_JAX,2026-11-01,8,2026,EverBank Stadium,EverBank Stadium,outdoors,,,JAX,IND,IND,JAX,,,,,,
 2026_08_KC_DEN,2026-11-01,8,2026,Empower Field at Mile High,Empower Field at Mile High,outdoors,,,DEN,KC,KC,DEN,,,,,,
 2026_08_LAC_LA,2026-11-01,8,2026,SoFi Stadium,SoFi Stadium,dome,,,LA,LAC,LAC,LA,,,,,,
-2026_08_LV_NYJ,2026-11-01,8,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYJ,LV,NYJ,LV,,,61.0,0.18282022216277213,58.0,0.19700358363981718
+2026_08_LV_NYJ,2026-11-01,8,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYJ,LV,NYJ,LV,,,61.0,0.18282022216277213,58.0,0.19700358363981715
 2026_08_MIN_DET,2026-11-01,8,2026,Ford Field,Ford Field,dome,,,DET,MIN,MIN,DET,,,,,,
 2026_08_NE_MIA,2026-11-01,8,2026,Hard Rock Stadium,Hard Rock Stadium,outdoors,,,MIA,NE,MIA,NE,,,,,,
 2026_08_PHI_WAS,2026-11-01,8,2026,Northwest Stadium,Northwest Stadium,outdoors,,,WAS,PHI,WAS,PHI,,,,,,

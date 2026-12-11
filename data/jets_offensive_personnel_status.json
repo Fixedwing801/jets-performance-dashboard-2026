@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T02:14:33.875906+00:00",
+  "generated_utc": "2026-12-11T05:10:59.927534+00:00",
   "weeks_with_snap_data": [
     1,
     2,
@@ -22,8 +22,8 @@
     "Tight end",
     "Wide receiver"
   ],
-  "injury_rows": 49,
-  "offensive_injury_rows": 49,
+  "injury_rows": 52,
+  "offensive_injury_rows": 52,
   "offensive_injury_snap_matches": 18,
   "limitations": [
     "PFR snap counts measure player exposure by game, not exact personnel group or formation on each play.",
