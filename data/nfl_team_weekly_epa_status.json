@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T04:59:45.625593+00:00",
+  "generated_utc": "2026-12-13T03:48:03.724565+00:00",
   "source": "nflverse 2026 play-by-play; eligible run/pass plays with non-null EPA",
   "weeks": [
     1,
@@ -247,7 +247,7 @@
   "latest_week_games_missing": 14,
   "latest_week_teams_on_bye": 2,
   "schedule_source_status": "available",
-  "schedule_last_successful_utc": "2026-12-12T04:59:35.557331+00:00",
+  "schedule_last_successful_utc": "2026-12-13T03:47:56.117056+00:00",
   "schedule_file_available": true,
   "eligible_team_week_plays": 23767,
   "bye_weeks_and_missing_team_weeks": "not zero-filled or interpolated",

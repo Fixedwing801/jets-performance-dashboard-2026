@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T04:59:42.311464+00:00",
+  "generated_utc": "2026-12-13T03:48:01.284006+00:00",
   "source_rows": 33773,
   "jets_game_side_rows": 24,
   "weeks": [
@@ -65,5 +65,5 @@
       "pbp_participation_2026.parquet": "pending_postseason"
     }
   },
-  "source_status_generated_utc": "2026-12-12T04:59:35.283401+00:00"
+  "source_status_generated_utc": "2026-12-13T03:47:55.611804+00:00"
 }
