@@ -73,7 +73,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 10,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,INA
 7,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,ACT
 8,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,INA
-14,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,ACT
+14,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,INA
 9,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,INA
 5,REG,NYJ,WR,00-0033375,PatrTi00,Tim Patrick,ACT
 2,REG,NYJ,OL,00-0034768,OkorCh00,Chukwuma Okorafor,ACT
@@ -218,7 +218,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 1,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,DEV
 3,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
 11,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
-14,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
+14,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,INA
 4,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
 12,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
 8,REG,NYJ,DL,00-0036788,HeflJa00,Jack Heflin,ACT
@@ -388,7 +388,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 10,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,INA
 4,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,ACT
 11,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,INA
-14,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,ACT
+14,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,INA
 2,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,ACT
 12,REG,NYJ,TE,00-0037755,WoodJe01,Jelani Woods,INA
 2,REG,NYJ,TE,00-0037805,RuckJe00,Jeremy Ruckert,ACT
@@ -462,7 +462,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 3,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,DEV
 2,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,DEV
 1,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,DEV
-14,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,DEV
+14,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,ACT
 9,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,INA
 7,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,ACT
 12,REG,NYJ,OL,00-0038194,LevaKo00,Kohl Levao,DEV
@@ -517,7 +517,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 8,REG,NYJ,QB,00-0039152,LeviWi00,Will Levis,DEV
 11,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,ACT
 9,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,INA
-14,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,ACT
+14,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,INA
 12,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,ACT
 10,REG,NYJ,OL,00-0039158,FreeBl00,Blake Freeland,ACT
 5,REG,NYJ,LB,00-0039284,McGrBr00,Braiden McGregor,RES
@@ -534,7 +534,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 9,REG,NYJ,LB,00-0039284,McGrBr00,Braiden McGregor,RES
 14,REG,NYJ,LB,00-0039284,McGrBr00,Braiden McGregor,RES
 1,REG,NYJ,DB,00-0039285,MonrJa00,Jarius Monroe,CUT
-14,REG,NYJ,LB,00-0039347,WallTr00,Trevin Wallace,ACT
+14,REG,NYJ,LB,00-0039347,WallTr00,Trevin Wallace,INA
 9,REG,NYJ,LB,00-0039347,WallTr00,Trevin Wallace,INA
 4,REG,NYJ,LB,00-0039347,WallTr00,Trevin Wallace,ACT
 5,REG,NYJ,LB,00-0039347,WallTr00,Trevin Wallace,ACT
@@ -554,7 +554,7 @@ week,game_type,team,position,gsis_id,pfr_id,full_name,status
 6,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
 8,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
 9,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
-14,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
+14,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,INA
 5,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
 4,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
 3,REG,NYJ,DB,00-0039372,BrowJa09,Jarvis Brownlee Jr.,ACT
