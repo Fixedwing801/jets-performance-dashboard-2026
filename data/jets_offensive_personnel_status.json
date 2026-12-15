@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T03:08:13.830472+00:00",
+  "generated_utc": "2026-12-15T09:23:46.754649+00:00",
   "weeks_with_snap_data": [
     1,
     2,
@@ -12,9 +12,10 @@
     9,
     10,
     11,
-    12
+    12,
+    14
   ],
-  "snap_rows": 208,
+  "snap_rows": 224,
   "position_groups": [
     "Offensive line",
     "Quarterback",

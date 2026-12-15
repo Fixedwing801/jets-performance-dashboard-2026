@@ -193,6 +193,7 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_13_SF_NYG,2026-12-06,13,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYG,SF,NYG,SF,,,,,,
 2026_13_WAS_TEN,2026-12-06,13,2026,Nissan Stadium,Nissan Stadium,outdoors,,,TEN,WAS,TEN,WAS,,,,,,
 2026_14_ATL_CLE,2026-12-13,14,2026,Huntington Bank Field,Huntington Bank Field,outdoors,,,CLE,ATL,ATL,CLE,,,,,,
+2026_14_BUF_GB,2026-12-13,14,2026,Lambeau Field,Lambeau Field,outdoors,,,GB,BUF,BUF,GB,,,,,,
 2026_14_CHI_MIA,2026-12-13,14,2026,Hard Rock Stadium,Hard Rock Stadium,outdoors,,,MIA,CHI,CHI,MIA,,,,,,
 2026_14_DEN_NYJ,2026-12-13,14,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYJ,DEN,DEN,NYJ,,,69.0,-0.11750108684930924,60.0,-0.0019338699077758722
 2026_14_HOU_WAS,2026-12-13,14,2026,Northwest Stadium,Northwest Stadium,outdoors,,,WAS,HOU,HOU,WAS,,,,,,
@@ -203,5 +204,6 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_14_MIN_NE,2026-12-10,14,2026,Gillette Stadium,Gillette Stadium,outdoors,,,NE,MIN,MIN,NE,,,,,,
 2026_14_NO_CAR,2026-12-13,14,2026,Bank of America Stadium,Bank of America Stadium,outdoors,,,CAR,NO,NO,CAR,,,,,,
 2026_14_NYG_SEA,2026-12-13,14,2026,Lumen Field,Lumen Field,outdoors,,,SEA,NYG,NYG,SEA,,,,,,
+2026_14_PIT_JAX,2026-12-14,14,2026,EverBank Stadium,EverBank Stadium,outdoors,,,JAX,PIT,JAX,PIT,,,,,,
 2026_14_TB_BAL,2026-12-13,14,2026,M&T Bank Stadium,M&T Bank Stadium,outdoors,,,BAL,TB,BAL,TB,,,,,,
 2026_14_TEN_DET,2026-12-13,14,2026,Ford Field,Ford Field,dome,,,DET,TEN,DET,TEN,,,,,,

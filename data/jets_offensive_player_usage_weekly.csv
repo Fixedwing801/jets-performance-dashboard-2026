@@ -7,6 +7,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Adonai Mitchell,WR,Wide receiver,62.0,0.87,0.89,-0.020000000000000018,High-use,True,3
 11,Adonai Mitchell,WR,Wide receiver,37.0,0.62,0.87,-0.25,Regular,False,3
 12,Adonai Mitchell,WR,Wide receiver,35.0,0.65,0.62,0.030000000000000027,Regular,False,3
+14,Adonai Mitchell,WR,Wide receiver,62.0,0.84,0.65,0.18999999999999995,High-use,True,4
 1,Andrew Beck,FB,Running back,9.0,0.13,,,Spot / low,False,0
 2,Andrew Beck,FB,Running back,4.0,0.05,0.13,-0.08,Spot / low,False,0
 3,Andrew Beck,FB,Running back,2.0,0.03,0.05,-0.020000000000000004,Spot / low,False,0
@@ -17,6 +18,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Andrew Beck,FB,Running back,2.0,0.03,0.06,-0.03,Spot / low,False,0
 11,Andrew Beck,FB,Running back,1.0,0.02,0.03,-0.009999999999999998,Spot / low,False,0
 12,Andrew Beck,FB,Running back,7.0,0.13,0.02,0.11,Spot / low,False,0
+14,Andrew Beck,FB,Running back,2.0,0.03,0.13,-0.1,Spot / low,False,0
 1,Arian Smith,WR,Wide receiver,2.0,0.03,,,Spot / low,False,0
 2,Arian Smith,WR,Wide receiver,1.0,0.01,0.03,-0.019999999999999997,Spot / low,False,0
 1,Armand Membou,T,Offensive line,67.0,1.0,,,High-use,True,1
@@ -31,6 +33,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Armand Membou,T,Offensive line,71.0,1.0,1.0,0.0,High-use,True,10
 11,Armand Membou,T,Offensive line,60.0,1.0,1.0,0.0,High-use,True,11
 12,Armand Membou,T,Offensive line,54.0,1.0,1.0,0.0,High-use,True,12
+14,Armand Membou,T,Offensive line,74.0,1.0,1.0,0.0,High-use,True,13
 1,Braelon Allen,RB,Running back,27.0,0.4,,,Rotation,False,0
 2,Braelon Allen,RB,Running back,23.0,0.31,0.4,-0.09000000000000002,Rotation,False,0
 3,Braelon Allen,RB,Running back,34.0,0.52,0.31,0.21000000000000002,Regular,False,0
@@ -43,6 +46,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Braelon Allen,RB,Running back,34.0,0.48,0.59,-0.10999999999999999,Rotation,False,5
 11,Braelon Allen,RB,Running back,22.0,0.37,0.48,-0.10999999999999999,Rotation,False,5
 12,Braelon Allen,RB,Running back,33.0,0.61,0.37,0.24,Regular,False,5
+14,Braelon Allen,RB,Running back,41.0,0.55,0.61,-0.05999999999999994,Regular,False,5
 1,Breece Hall,RB,Running back,39.0,0.58,,,Regular,False,0
 2,Breece Hall,RB,Running back,48.0,0.65,0.58,0.07000000000000006,Regular,False,0
 3,Breece Hall,RB,Running back,32.0,0.48,0.65,-0.17000000000000004,Rotation,False,0
@@ -50,6 +54,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Breece Hall,RB,Running back,41.0,0.58,0.43,0.14999999999999997,Regular,False,0
 11,Breece Hall,RB,Running back,38.0,0.63,0.58,0.050000000000000044,Regular,False,0
 12,Breece Hall,RB,Running back,19.0,0.35,0.63,-0.28,Rotation,False,0
+14,Breece Hall,RB,Running back,33.0,0.45,0.35,0.10000000000000003,Rotation,False,0
 10,Cade Klubnik,QB,Quarterback,37.0,0.52,,,Regular,False,0
 4,Chukwuma Okorafor,OL,Offensive line,1.0,0.03,,,Spot / low,False,0
 1,Dylan Parham,OL,Offensive line,67.0,1.0,,,High-use,True,1
@@ -60,6 +65,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Dylan Parham,OL,Offensive line,13.0,0.18,1.0,-0.8200000000000001,Spot / low,False,4
 11,Dylan Parham,OL,Offensive line,60.0,1.0,0.18,0.8200000000000001,High-use,True,5
 12,Dylan Parham,OL,Offensive line,54.0,1.0,1.0,0.0,High-use,True,6
+14,Dylan Parham,OL,Offensive line,74.0,1.0,1.0,0.0,High-use,True,7
 1,Garrett Wilson,WR,Wide receiver,50.0,0.75,,,High-use,True,1
 2,Garrett Wilson,WR,Wide receiver,65.0,0.88,0.75,0.13,High-use,True,2
 3,Garrett Wilson,WR,Wide receiver,62.0,0.94,0.88,0.05999999999999994,High-use,True,3
@@ -71,6 +77,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Garrett Wilson,WR,Wide receiver,67.0,0.94,0.81,0.1299999999999999,High-use,True,9
 11,Garrett Wilson,WR,Wide receiver,54.0,0.9,0.94,-0.039999999999999925,High-use,True,10
 12,Garrett Wilson,WR,Wide receiver,41.0,0.76,0.9,-0.14,High-use,True,11
+14,Garrett Wilson,WR,Wide receiver,69.0,0.93,0.76,0.17000000000000004,High-use,True,12
 1,Geno Smith,QB,Quarterback,67.0,1.0,,,High-use,True,1
 2,Geno Smith,QB,Quarterback,74.0,1.0,1.0,0.0,High-use,True,2
 3,Geno Smith,QB,Quarterback,66.0,1.0,1.0,0.0,High-use,True,3
@@ -83,6 +90,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Geno Smith,QB,Quarterback,34.0,0.48,1.0,-0.52,Rotation,False,9
 11,Geno Smith,QB,Quarterback,60.0,1.0,0.48,0.52,High-use,True,10
 12,Geno Smith,QB,Quarterback,54.0,1.0,1.0,0.0,High-use,True,11
+14,Geno Smith,QB,Quarterback,74.0,1.0,1.0,0.0,High-use,True,12
 4,Isaiah Davis,RB,Running back,2.0,0.06,,,Spot / low,False,0
 5,Isaiah Davis,RB,Running back,10.0,0.14,0.06,0.08000000000000002,Spot / low,False,0
 6,Isaiah Davis,RB,Running back,8.0,0.13,0.14,-0.010000000000000009,Spot / low,False,0
@@ -100,6 +108,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 9,Isaiah Williams,WR,Wide receiver,38.0,0.6,0.16,0.43999999999999995,Regular,False,3
 10,Isaiah Williams,WR,Wide receiver,50.0,0.7,0.6,0.09999999999999998,Regular,True,4
 12,Isaiah Williams,WR,Wide receiver,22.0,0.41,0.7,-0.29,Rotation,False,4
+14,Isaiah Williams,WR,Wide receiver,3.0,0.04,0.41,-0.37,Spot / low,False,4
 1,Jelani Woods,TE,Tight end,16.0,0.24,,,Spot / low,False,0
 2,Jelani Woods,TE,Tight end,21.0,0.28,0.24,0.040000000000000036,Rotation,False,0
 3,Jelani Woods,TE,Tight end,25.0,0.38,0.28,0.09999999999999998,Rotation,False,0
@@ -121,6 +130,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Jeremy Ruckert,TE,Tight end,15.0,0.21,0.19,0.01999999999999999,Spot / low,False,0
 11,Jeremy Ruckert,TE,Tight end,16.0,0.27,0.21,0.060000000000000026,Rotation,False,0
 12,Jeremy Ruckert,TE,Tight end,28.0,0.52,0.27,0.25,Regular,False,0
+14,Jeremy Ruckert,TE,Tight end,16.0,0.22,0.52,-0.30000000000000004,Spot / low,False,0
 1,Joe Tippmann,C,Offensive line,67.0,1.0,,,High-use,True,1
 2,Joe Tippmann,C,Offensive line,74.0,1.0,1.0,0.0,High-use,True,2
 3,Joe Tippmann,C,Offensive line,66.0,1.0,1.0,0.0,High-use,True,3
@@ -133,6 +143,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Joe Tippmann,C,Offensive line,71.0,1.0,1.0,0.0,High-use,True,10
 11,Joe Tippmann,C,Offensive line,60.0,1.0,1.0,0.0,High-use,True,11
 12,Joe Tippmann,C,Offensive line,54.0,1.0,1.0,0.0,High-use,True,12
+14,Joe Tippmann,C,Offensive line,74.0,1.0,1.0,0.0,High-use,True,13
 3,Jordan Meredith,OL,Offensive line,28.0,0.42,,,Rotation,False,0
 4,Jordan Meredith,OL,Offensive line,32.0,1.0,0.42,0.5800000000000001,High-use,True,1
 5,Jordan Meredith,OL,Offensive line,70.0,1.0,1.0,0.0,High-use,True,2
@@ -151,6 +162,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Josh Myers,C,Offensive line,71.0,1.0,1.0,0.0,High-use,True,10
 11,Josh Myers,C,Offensive line,60.0,1.0,1.0,0.0,High-use,True,11
 12,Josh Myers,C,Offensive line,54.0,1.0,1.0,0.0,High-use,True,12
+14,Josh Myers,C,Offensive line,74.0,1.0,1.0,0.0,High-use,True,13
 1,Kenyon Sadiq,TE,Tight end,28.0,0.42,,,Rotation,False,0
 2,Kenyon Sadiq,TE,Tight end,27.0,0.36,0.42,-0.06,Rotation,False,0
 3,Kenyon Sadiq,TE,Tight end,38.0,0.58,0.36,0.21999999999999997,Regular,False,0
@@ -163,6 +175,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Kenyon Sadiq,TE,Tight end,29.0,0.41,0.57,-0.15999999999999998,Rotation,False,0
 11,Kenyon Sadiq,TE,Tight end,35.0,0.58,0.41,0.16999999999999998,Regular,False,0
 12,Kenyon Sadiq,TE,Tight end,28.0,0.52,0.58,-0.05999999999999994,Regular,False,0
+14,Kenyon Sadiq,TE,Tight end,39.0,0.53,0.52,0.010000000000000009,Regular,False,0
 3,Malik McClain,WR,Wide receiver,18.0,0.27,,,Rotation,False,0
 4,Malik McClain,WR,Wide receiver,1.0,0.03,0.27,-0.24000000000000002,Spot / low,False,0
 5,Malik McClain,WR,Wide receiver,2.0,0.03,0.03,0.0,Spot / low,False,0
@@ -180,6 +193,7 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Mason Taylor,TE,Tight end,53.0,0.75,0.63,0.12,High-use,True,1
 11,Mason Taylor,TE,Tight end,50.0,0.83,0.75,0.07999999999999996,High-use,True,2
 12,Mason Taylor,TE,Tight end,42.0,0.78,0.83,-0.04999999999999993,High-use,True,3
+14,Mason Taylor,TE,Tight end,48.0,0.65,0.78,-0.13,Regular,False,3
 3,Max Mitchell,OL,Offensive line,2.0,0.03,,,Spot / low,False,0
 1,Olu Fashanu,OL,Offensive line,67.0,1.0,,,High-use,True,1
 2,Olu Fashanu,OL,Offensive line,74.0,1.0,1.0,0.0,High-use,True,2
@@ -193,12 +207,14 @@ week,player,position,position_group,offensive_snaps,offensive_snap_share,prior_w
 10,Olu Fashanu,OL,Offensive line,71.0,1.0,1.0,0.0,High-use,True,10
 11,Olu Fashanu,OL,Offensive line,60.0,1.0,1.0,0.0,High-use,True,11
 12,Olu Fashanu,OL,Offensive line,54.0,1.0,1.0,0.0,High-use,True,12
+14,Olu Fashanu,OL,Offensive line,74.0,1.0,1.0,0.0,High-use,True,13
 1,Omar Cooper,WR,Wide receiver,5.0,0.07,,,Spot / low,False,0
 6,Omar Cooper,WR,Wide receiver,51.0,0.82,0.07,0.75,High-use,True,1
 7,Omar Cooper,WR,Wide receiver,38.0,0.64,0.82,-0.17999999999999994,Regular,False,1
 8,Omar Cooper,WR,Wide receiver,50.0,0.78,0.64,0.14,High-use,True,2
 9,Omar Cooper,WR,Wide receiver,54.0,0.86,0.78,0.07999999999999996,High-use,True,3
 10,Omar Cooper,WR,Wide receiver,1.0,0.01,0.86,-0.85,Spot / low,False,3
+14,Omar Cooper,WR,Wide receiver,57.0,0.77,0.01,0.76,High-use,True,4
 3,Sterling Shepard,WR,Wide receiver,30.0,0.45,,,Rotation,False,0
 4,Sterling Shepard,WR,Wide receiver,17.0,0.53,0.45,0.08000000000000002,Regular,False,0
 11,Sterling Shepard,WR,Wide receiver,22.0,0.37,0.53,-0.16000000000000003,Rotation,False,0
