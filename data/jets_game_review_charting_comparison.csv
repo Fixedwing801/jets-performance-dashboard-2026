@@ -16,7 +16,7 @@ game_id,week,opponent,side,metric,metric_label,metric_type,population,latest_val
 2026_14_DEN_NYJ,14,DEN,defense,is_motion_rate,Motion rate (all plays),rate,all_scrimmage_plays,0.5166666666666667,60,60,0.6138211382113821,738,12,-0.09715447154471535
 2026_14_DEN_NYJ,14,DEN,defense,is_play_action_rate,Play action (pass plays),rate,pass_plays,0.1707317073170731,41,60,0.26356589147286824,387,12,-0.09283418415579514
 2026_14_DEN_NYJ,14,DEN,defense,is_rpo_rate,RPO rate (all plays),rate,all_scrimmage_plays,0.0833333333333333,60,60,0.06910569105691056,738,12,0.014227642276422744
-2026_14_DEN_NYJ,14,DEN,defense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.0975609756097561,41,60,0.1007751937984496,387,12,-0.003214218188693496
+2026_14_DEN_NYJ,14,DEN,defense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.1219512195121951,41,60,0.1007751937984496,387,12,0.021176025713745508
 2026_14_DEN_NYJ,14,DEN,defense,is_no_huddle_rate,No-huddle rate (all plays),rate,all_scrimmage_plays,0.0333333333333333,60,60,0.06368563685636854,738,12,-0.030352303523035237
 2026_14_DEN_NYJ,14,DEN,defense,is_trick_play_rate,Trick play (all plays),rate,all_scrimmage_plays,0.0,60,60,0.005420054200542002,738,12,-0.005420054200542002
 2026_14_DEN_NYJ,14,DEN,defense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.2439024390243902,41,60,0.18087855297157623,387,12,0.06302388605281398
