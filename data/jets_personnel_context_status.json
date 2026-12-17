@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T20:43:18.368556+00:00",
+  "generated_utc": "2026-12-17T17:35:04.536330+00:00",
   "weeks_with_snap_data": [
     1,
     2,
@@ -21,8 +21,8 @@
     "Linebacker",
     "Secondary"
   ],
-  "injury_rows": 111,
-  "defensive_injury_rows": 59,
+  "injury_rows": 117,
+  "defensive_injury_rows": 62,
   "defensive_injury_snap_matches": 31,
   "limitations": [
     "PFR snap counts show player exposure by game, not the exact 11 defenders on each charted passing play.",
