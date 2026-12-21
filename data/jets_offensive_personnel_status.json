@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T11:05:01.766102+00:00",
+  "generated_utc": "2026-12-21T20:44:12.127817+00:00",
   "weeks_with_snap_data": [
     1,
     2,
@@ -13,9 +13,10 @@
     10,
     11,
     12,
-    14
+    14,
+    15
   ],
-  "snap_rows": 224,
+  "snap_rows": 243,
   "position_groups": [
     "Offensive line",
     "Quarterback",
@@ -25,7 +26,7 @@
   ],
   "injury_rows": 55,
   "offensive_injury_rows": 55,
-  "offensive_injury_snap_matches": 18,
+  "offensive_injury_snap_matches": 19,
   "limitations": [
     "PFR snap counts measure player exposure by game, not exact personnel group or formation on each play.",
     "Position-group shares are sums of player snaps; because multiple players share a play, interpret as workload composition rather than mutually exclusive shares of 11 players.",

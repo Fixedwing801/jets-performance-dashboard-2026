@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-21T11:05:02.573952+00:00",
-  "snap_player_week_rows": 224,
-  "matched_player_week_rows": 224,
+  "generated_utc": "2026-12-21T20:44:13.108383+00:00",
+  "snap_player_week_rows": 243,
+  "matched_player_week_rows": 243,
   "unmatched_player_week_rows": 0,
   "match_rate": 1.0,
-  "weekly_stat_record_rows": 155,
-  "no_weekly_stat_record_rows": 69,
-  "weekly_stat_record_rate": 0.6919642857142857,
-  "total_snap_exposure": 8976,
-  "stats_record_snap_exposure": 5857,
-  "stats_record_snap_coverage_pct": 65.2517825311943,
+  "weekly_stat_record_rows": 168,
+  "no_weekly_stat_record_rows": 75,
+  "weekly_stat_record_rate": 0.691358024691358,
+  "total_snap_exposure": 9757,
+  "stats_record_snap_exposure": 6351,
+  "stats_record_snap_coverage_pct": 65.09172901506611,
   "weeks": [
     1,
     2,
@@ -23,7 +23,8 @@
     10,
     11,
     12,
-    14
+    14,
+    15
   ],
   "limitations": [
     "Official weekly box-score and EPA fields are combined with PFR offensive snap exposure.",

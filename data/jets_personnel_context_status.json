@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T11:05:00.227378+00:00",
+  "generated_utc": "2026-12-21T20:44:10.199638+00:00",
   "weeks_with_snap_data": [
     1,
     2,
@@ -13,9 +13,10 @@
     10,
     11,
     12,
-    14
+    14,
+    15
   ],
-  "snap_rows": 231,
+  "snap_rows": 253,
   "position_groups": [
     "Defensive line",
     "Linebacker",
@@ -23,7 +24,7 @@
   ],
   "injury_rows": 117,
   "defensive_injury_rows": 62,
-  "defensive_injury_snap_matches": 31,
+  "defensive_injury_snap_matches": 33,
   "limitations": [
     "PFR snap counts show player exposure by game, not the exact 11 defenders on each charted passing play.",
     "Weekly position-group snap shares are aggregate exposure and cannot establish which personnel were on the field for a given play.",
