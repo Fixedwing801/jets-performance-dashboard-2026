@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-17T17:34:57.326619+00:00",
+  "generated_utc": "2026-12-21T11:04:52.370437+00:00",
   "source": "nflverse 2026 play-by-play",
-  "latest_week": 14,
-  "forecast_week": 15,
-  "backtest_observations": 640,
+  "latest_week": 15,
+  "forecast_week": 16,
+  "backtest_observations": 700,
   "formula": "60% play-weighted mean of latest three team games + 40% play-weighted season-to-date mean; shrink 20% toward play-weighted league mean",
   "scope": "Team-level EPA/play forecast, not opponent/matchup-adjusted and not a player projection",
   "caveats": [
@@ -16,50 +16,50 @@
     {
       "side": "defense",
       "model": "blended_recent_and_season",
-      "observations": 320,
-      "mae": 0.13346623375252425,
-      "rmse": 0.17127715378803357,
-      "mean_error": 0.003604860532593604
+      "observations": 350,
+      "mae": 0.13506823003295967,
+      "rmse": 0.1719259273482269,
+      "mean_error": 0.0033935872294525785
     },
     {
       "side": "defense",
       "model": "team_season_average",
-      "observations": 320,
-      "mae": 0.1324713356516764,
-      "rmse": 0.17059644399436522,
-      "mean_error": 0.005916722263251666
+      "observations": 350,
+      "mae": 0.13404015754787402,
+      "rmse": 0.17104412279373904,
+      "mean_error": 0.00488095092838656
     },
     {
       "side": "defense",
       "model": "league_average",
-      "observations": 320,
-      "mae": 0.13357769462840358,
-      "rmse": 0.16801796145598658,
-      "mean_error": 0.008064526046362994
+      "observations": 350,
+      "mae": 0.1345982189737351,
+      "rmse": 0.16826667106793178,
+      "mean_error": 0.006671963589750623
     },
     {
       "side": "offense",
       "model": "blended_recent_and_season",
-      "observations": 320,
-      "mae": 0.13322996412430652,
-      "rmse": 0.1660980113053261,
-      "mean_error": 0.004738562393523981
+      "observations": 350,
+      "mae": 0.13270237750966676,
+      "rmse": 0.1647666082076838,
+      "mean_error": 0.0037723844402638733
     },
     {
       "side": "offense",
       "model": "team_season_average",
-      "observations": 320,
-      "mae": 0.13503142000783855,
-      "rmse": 0.16773850861289016,
-      "mean_error": 0.008048788558156833
+      "observations": 350,
+      "mae": 0.13445680891334266,
+      "rmse": 0.16656256112824092,
+      "mean_error": 0.006282164703821486
     },
     {
       "side": "offense",
       "model": "league_average",
-      "observations": 320,
-      "mae": 0.13357769462840358,
-      "rmse": 0.16801796145598658,
-      "mean_error": 0.008064526046362994
+      "observations": 350,
+      "mae": 0.1345982189737351,
+      "rmse": 0.16826667106793178,
+      "mean_error": 0.00667196358975062
     }
   ]
 }

@@ -1,17 +1,17 @@
-week,side,player,position,offense_snaps,snap_share,stats_record_status,total_yards,total_tds,touches,passing_yards,rushing_yards,receiving_yards,passing_epa,receiving_epa,targets,receptions,data_basis,defense_snaps,total_tackles,sacks,qb_hits,interceptions,passes_defended,tackles_for_loss,forced_fumbles,disruption_events
-14,offense,Geno Smith,QB,74.0,1.0,Recorded,197.0,1.0,3.0,171.0,26.0,0.0,-7.98312769228065,0.0,0.0,0.0,Snap-linked box score,,,,,,,,,
-14,offense,Braelon Allen,RB,41.0,0.55,Recorded,73.0,0.0,17.0,0.0,62.0,11.0,0.0,-1.5879482750540586,3.0,1.0,Snap-linked box score,,,,,,,,,
-14,offense,Breece Hall,RB,33.0,0.45,Recorded,56.0,0.0,14.0,0.0,41.0,15.0,0.0,-2.666073863382823,7.0,3.0,Snap-linked box score,,,,,,,,,
-14,offense,Mason Taylor,TE,48.0,0.65,Recorded,54.0,0.0,4.0,0.0,0.0,54.0,0.0,1.5728118048996778,5.0,4.0,Snap-linked box score,,,,,,,,,
-14,offense,Garrett Wilson,WR,69.0,0.93,Recorded,46.0,0.0,5.0,0.0,0.0,46.0,0.0,0.1190447732037469,8.0,5.0,Snap-linked box score,,,,,,,,,
-14,offense,Kenyon Sadiq,TE,39.0,0.53,Recorded,24.0,0.0,2.0,0.0,0.0,24.0,0.0,0.5433499420811372,2.0,2.0,Snap-linked box score,,,,,,,,,
-14,offense,Omar Cooper,WR,57.0,0.77,Recorded,19.0,0.0,3.0,0.0,0.0,19.0,0.0,-0.6928437068413953,5.0,3.0,Snap-linked box score,,,,,,,,,
-14,offense,Adonai Mitchell,WR,62.0,0.84,Recorded,1.0,1.0,1.0,0.0,0.0,1.0,0.0,-3.49425849009154,6.0,1.0,Snap-linked box score,,,,,,,,,
-14,defense,Kingsley Enagbare,DE,,0.65,Recorded,,,,,,,,,,,Snap-linked box score,41.0,2.0,1.0,6.0,0.0,0.0,1.0,0.0,8.0
-14,defense,David Bailey,DE,,0.79,Recorded,,,,,,,,,,,Snap-linked box score,50.0,6.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0
-14,defense,Jowon Briggs,DL,,0.35,Recorded,,,,,,,,,,,Snap-linked box score,22.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0
-14,defense,Azareye'h Thomas,CB,,1.0,Recorded,,,,,,,,,,,Snap-linked box score,63.0,5.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0
-14,defense,Will McDonald,DE,,0.44,Recorded,,,,,,,,,,,Snap-linked box score,28.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
-14,defense,Darrell Jackson Jr.,DL,,0.35,Recorded,,,,,,,,,,,Snap-linked box score,22.0,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
-14,defense,Brandon Stephens,CB,,0.98,Recorded,,,,,,,,,,,Snap-linked box score,62.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-14,defense,Dane Belton,S,,1.0,Recorded,,,,,,,,,,,Snap-linked box score,63.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+week,side,player,player_id,position,snap_share,data_basis,completions,pass_attempts,passing_interceptions,passing_yards,rushing_yards,receiving_yards,total_yards,total_tds,touches,total_tackles,sacks,qb_hits,interceptions,passes_defended,tackles_for_loss,forced_fumbles,disruption_events
+15,offense,Geno Smith,00-0030565,QB,,Box score only; snap counts pending,18.0,23.0,1.0,261.0,-1.0,0.0,260.0,2.0,2.0,,,,,,,,
+15,offense,Braelon Allen,00-0039794,RB,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,86.0,10.0,96.0,1.0,27.0,,,,,,,,
+15,offense,Garrett Wilson,00-0037740,WR,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,77.0,77.0,1.0,4.0,,,,,,,,
+15,offense,Adonai Mitchell,00-0039890,WR,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,49.0,49.0,0.0,2.0,,,,,,,,
+15,offense,Breece Hall,00-0038120,RB,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,40.0,9.0,49.0,0.0,14.0,,,,,,,,
+15,offense,Jeremy Ruckert,00-0037805,TE,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,49.0,49.0,0.0,2.0,,,,,,,,
+15,offense,Kenyon Sadiq,00-0041032,TE,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,48.0,48.0,1.0,4.0,,,,,,,,
+15,offense,Mason Taylor,00-0040736,TE,,Box score only; snap counts pending,0.0,0.0,0.0,0.0,0.0,47.0,47.0,1.0,3.0,,,,,,,,
+15,defense,Darrell Jackson Jr.,00-0041549,DT,,Box score only; snap counts pending,,,,,,,,,,3.0,1.0,1.0,0.0,0.0,2.0,0.0,4.0
+15,defense,Kingsley Enagbare,00-0037083,LB,,Box score only; snap counts pending,,,,,,,,,,1.0,0.0,4.0,0.0,1.0,0.0,0.0,4.0
+15,defense,Dane Belton,00-0038123,SAF,,Box score only; snap counts pending,,,,,,,,,,7.0,0.0,2.0,0.0,1.0,1.0,0.0,3.0
+15,defense,Minkah Fitzpatrick,00-0034789,FS,,Box score only; snap counts pending,,,,,,,,,,8.0,0.0,0.0,1.0,1.0,1.0,0.0,2.0
+15,defense,Joseph Ossai,00-0036902,DE,,Box score only; snap counts pending,,,,,,,,,,1.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0
+15,defense,D'Angelo Ponds,00-0041038,CB,,Box score only; snap counts pending,,,,,,,,,,8.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
+15,defense,David Bailey,00-0041026,LB,,Box score only; snap counts pending,,,,,,,,,,1.0,0.5,1.0,0.0,0.0,0.0,0.0,1.5
+15,defense,Azareye'h Thomas,00-0040133,CB,,Box score only; snap counts pending,,,,,,,,,,3.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0

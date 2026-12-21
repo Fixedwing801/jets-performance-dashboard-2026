@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-17T17:34:44.577584+00:00",
-  "latest_pbp_week": 14,
+  "generated_utc": "2026-12-21T11:04:39.837140+00:00",
+  "latest_pbp_week": 15,
   "ratings_through_completed_week": 14,
-  "excluded_incomplete_week": false,
+  "excluded_incomplete_week": true,
   "model": "Ridge-adjusted EPA: play EPA = intercept + offense effect - opponent defense effect + home-field effect; penalty 12; separate overall/pass/run fits",
   "not_dvoa": true,
   "external_sources": [
@@ -11,7 +11,7 @@
       "url": "https://themarginsports.com/v1/nfl/team-epa.csv",
       "permission": "Free to use with credit; stable v1 feed documented by provider",
       "status": "available",
-      "checked_utc": "2026-12-17T17:34:44.182985+00:00",
+      "checked_utc": "2026-12-21T11:04:39.505393+00:00",
       "rows": 32,
       "columns": [
         "schema_version",
@@ -35,7 +35,7 @@
         "def_success_rate"
       ],
       "http_status": 200,
-      "bytes": 4436,
+      "bytes": 4422,
       "saved_file": "external_the_margin_team_epa.csv"
     }
   ]
