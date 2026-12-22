@@ -1,29 +1,29 @@
 game_id,week,opponent,side,metric,metric_label,metric_type,population,latest_value,latest_sample_plays,latest_charting_plays,previous_weighted_value,previous_sample_plays,previous_games,delta
-2026_14_DEN_NYJ,14,DEN,offense,is_motion_rate,Motion rate (all plays),rate,all_scrimmage_plays,0.4927536231884058,69,69,0.5021337126600285,703,12,-0.009380089471622666
-2026_14_DEN_NYJ,14,DEN,offense,is_play_action_rate,Play action (pass plays),rate,pass_plays,0.2051282051282051,39,69,0.21428571428571427,392,12,-0.00915750915750918
-2026_14_DEN_NYJ,14,DEN,offense,is_rpo_rate,RPO rate (all plays),rate,all_scrimmage_plays,0.0579710144927536,69,69,0.049786628733997126,703,12,0.008184385758756477
-2026_14_DEN_NYJ,14,DEN,offense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.1025641025641025,39,69,0.1020408163265306,392,12,0.0005232862375719044
-2026_14_DEN_NYJ,14,DEN,offense,is_no_huddle_rate,No-huddle rate (all plays),rate,all_scrimmage_plays,0.0579710144927536,69,69,0.061166429587482175,703,12,-0.0031954150947285723
-2026_14_DEN_NYJ,14,DEN,offense,is_trick_play_rate,Trick play (all plays),rate,all_scrimmage_plays,0.0,69,69,0.004267425320056885,703,12,-0.004267425320056885
-2026_14_DEN_NYJ,14,DEN,offense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.1538461538461538,39,69,0.11989795918367341,392,12,0.03394819466248039
-2026_14_DEN_NYJ,14,DEN,offense,is_interception_worthy_rate,Interception-worthy (pass plays),rate,pass_plays,0.0256410256410256,39,69,0.017857142857142842,392,12,0.007783882783882756
-2026_14_DEN_NYJ,14,DEN,offense,is_drop_rate,Drop (pass plays),rate,pass_plays,0.0769230769230769,39,69,0.05102040816326527,392,12,0.025902668759811627
-2026_14_DEN_NYJ,14,DEN,offense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.717948717948718,39,69,0.6913265306122449,392,12,0.026622187336473035
-2026_14_DEN_NYJ,14,DEN,offense,n_blitzers_avg,Average blitzers (pass plays),average,pass_plays,0.5641025641025641,39,69,0.37755102040816324,392,12,0.18655154369440086
-2026_14_DEN_NYJ,14,DEN,offense,n_pass_rushers_avg,Average pass rushers (pass plays),average,pass_plays,4.564102564102564,39,69,4.321428571428571,392,12,0.2426739926739927
-2026_14_DEN_NYJ,14,DEN,offense,n_defense_box_avg,Average defenders in box (all plays),average,all_scrimmage_plays,6.6231884057971016,69,69,6.4281650071123755,703,12,0.19502339868472607
-2026_14_DEN_NYJ,14,DEN,offense,n_offense_backfield_avg,Average offensive backfield players (all plays),average,all_scrimmage_plays,1.144927536231884,69,69,1.1152204836415363,703,12,0.029707052590347782
-2026_14_DEN_NYJ,14,DEN,defense,is_motion_rate,Motion rate (all plays),rate,all_scrimmage_plays,0.5166666666666667,60,60,0.6138211382113821,738,12,-0.09715447154471535
-2026_14_DEN_NYJ,14,DEN,defense,is_play_action_rate,Play action (pass plays),rate,pass_plays,0.1707317073170731,41,60,0.26356589147286824,387,12,-0.09283418415579514
-2026_14_DEN_NYJ,14,DEN,defense,is_rpo_rate,RPO rate (all plays),rate,all_scrimmage_plays,0.0833333333333333,60,60,0.06910569105691056,738,12,0.014227642276422744
-2026_14_DEN_NYJ,14,DEN,defense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.1219512195121951,41,60,0.1007751937984496,387,12,0.021176025713745508
-2026_14_DEN_NYJ,14,DEN,defense,is_no_huddle_rate,No-huddle rate (all plays),rate,all_scrimmage_plays,0.0333333333333333,60,60,0.06368563685636854,738,12,-0.030352303523035237
-2026_14_DEN_NYJ,14,DEN,defense,is_trick_play_rate,Trick play (all plays),rate,all_scrimmage_plays,0.0,60,60,0.005420054200542002,738,12,-0.005420054200542002
-2026_14_DEN_NYJ,14,DEN,defense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.2439024390243902,41,60,0.18087855297157623,387,12,0.06302388605281398
-2026_14_DEN_NYJ,14,DEN,defense,is_interception_worthy_rate,Interception-worthy (pass plays),rate,pass_plays,0.024390243902439,41,60,0.01808785529715761,387,12,0.00630238860528139
-2026_14_DEN_NYJ,14,DEN,defense,is_drop_rate,Drop (pass plays),rate,pass_plays,0.0,41,60,0.03617571059431523,387,12,-0.03617571059431523
-2026_14_DEN_NYJ,14,DEN,defense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.6829268292682927,41,60,0.6589147286821705,387,12,0.024012100586122243
-2026_14_DEN_NYJ,14,DEN,defense,n_blitzers_avg,Average blitzers (pass plays),average,pass_plays,0.5121951219512195,41,60,0.4625322997416021,387,12,0.04966282220961743
-2026_14_DEN_NYJ,14,DEN,defense,n_pass_rushers_avg,Average pass rushers (pass plays),average,pass_plays,4.487804878048781,41,60,4.423772609819121,387,12,0.0640322682296599
-2026_14_DEN_NYJ,14,DEN,defense,n_defense_box_avg,Average defenders in box (all plays),average,all_scrimmage_plays,6.416666666666667,60,60,6.456639566395664,738,12,-0.03997289972899676
-2026_14_DEN_NYJ,14,DEN,defense,n_offense_backfield_avg,Average offensive backfield players (all plays),average,all_scrimmage_plays,1.1333333333333333,60,60,1.184281842818428,738,12,-0.05094850948509477
+2026_15_NYJ_ARI,15,ARI,offense,is_motion_rate,Motion rate (all plays),rate,all_scrimmage_plays,0.417910447761194,67,67,0.5012953367875648,772,13,-0.08338488902637076
+2026_15_NYJ_ARI,15,ARI,offense,is_play_action_rate,Play action (pass plays),rate,pass_plays,0.2222222222222222,27,67,0.21345707656612528,431,13,0.008765145656096929
+2026_15_NYJ_ARI,15,ARI,offense,is_rpo_rate,RPO rate (all plays),rate,all_scrimmage_plays,0.1194029850746268,67,67,0.05051813471502588,772,13,0.06888485035960092
+2026_15_NYJ_ARI,15,ARI,offense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.074074074074074,27,67,0.10208816705336425,431,13,-0.02801409297929025
+2026_15_NYJ_ARI,15,ARI,offense,is_no_huddle_rate,No-huddle rate (all plays),rate,all_scrimmage_plays,0.1194029850746268,67,67,0.06088082901554401,772,13,0.058522156059082786
+2026_15_NYJ_ARI,15,ARI,offense,is_trick_play_rate,Trick play (all plays),rate,all_scrimmage_plays,0.0,67,67,0.003886010362694288,772,13,-0.003886010362694288
+2026_15_NYJ_ARI,15,ARI,offense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.2962962962962963,27,67,0.12296983758700691,431,13,0.17332645870928937
+2026_15_NYJ_ARI,15,ARI,offense,is_interception_worthy_rate,Interception-worthy (pass plays),rate,pass_plays,0.037037037037037,27,67,0.018561484918793485,431,13,0.018475552118243515
+2026_15_NYJ_ARI,15,ARI,offense,is_drop_rate,Drop (pass plays),rate,pass_plays,0.0,27,67,0.05336426914153129,431,13,-0.05336426914153129
+2026_15_NYJ_ARI,15,ARI,offense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.7777777777777778,27,67,0.6937354988399071,431,13,0.08404227893787064
+2026_15_NYJ_ARI,15,ARI,offense,n_blitzers_avg,Average blitzers (pass plays),average,pass_plays,0.7037037037037037,27,67,0.39443155452436196,431,13,0.30927214917934176
+2026_15_NYJ_ARI,15,ARI,offense,n_pass_rushers_avg,Average pass rushers (pass plays),average,pass_plays,4.666666666666667,27,67,4.34338747099768,431,13,0.3232791956689871
+2026_15_NYJ_ARI,15,ARI,offense,n_defense_box_avg,Average defenders in box (all plays),average,all_scrimmage_plays,6.626865671641791,67,67,6.44559585492228,772,13,0.18126981671951103
+2026_15_NYJ_ARI,15,ARI,offense,n_offense_backfield_avg,Average offensive backfield players (all plays),average,all_scrimmage_plays,1.2686567164179106,67,67,1.1178756476683938,772,13,0.1507810687495168
+2026_15_NYJ_ARI,15,ARI,defense,is_motion_rate,Motion rate (all plays),rate,all_scrimmage_plays,0.5909090909090909,66,66,0.606516290726817,798,13,-0.01560719981772607
+2026_15_NYJ_ARI,15,ARI,defense,is_play_action_rate,Play action (pass plays),rate,pass_plays,0.0714285714285714,42,66,0.2546728971962617,428,13,-0.18324432576769029
+2026_15_NYJ_ARI,15,ARI,defense,is_rpo_rate,RPO rate (all plays),rate,all_scrimmage_plays,0.0,66,66,0.07017543859649121,798,13,-0.07017543859649121
+2026_15_NYJ_ARI,15,ARI,defense,is_screen_pass_rate,Screen pass (pass plays),rate,pass_plays,0.0238095238095238,42,66,0.10280373831775699,428,13,-0.07899421450823318
+2026_15_NYJ_ARI,15,ARI,defense,is_no_huddle_rate,No-huddle rate (all plays),rate,all_scrimmage_plays,0.2121212121212121,66,66,0.0614035087719298,798,13,0.1507177033492823
+2026_15_NYJ_ARI,15,ARI,defense,is_trick_play_rate,Trick play (all plays),rate,all_scrimmage_plays,0.0,66,66,0.005012531328320798,798,13,-0.005012531328320798
+2026_15_NYJ_ARI,15,ARI,defense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.0476190476190476,42,66,0.18691588785046728,428,13,-0.1392968402314197
+2026_15_NYJ_ARI,15,ARI,defense,is_interception_worthy_rate,Interception-worthy (pass plays),rate,pass_plays,0.0476190476190476,42,66,0.018691588785046717,428,13,0.028927458834000885
+2026_15_NYJ_ARI,15,ARI,defense,is_drop_rate,Drop (pass plays),rate,pass_plays,0.0,42,66,0.03271028037383176,428,13,-0.03271028037383176
+2026_15_NYJ_ARI,15,ARI,defense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.5238095238095238,42,66,0.6612149532710281,428,13,-0.13740542946150425
+2026_15_NYJ_ARI,15,ARI,defense,n_blitzers_avg,Average blitzers (pass plays),average,pass_plays,0.2142857142857142,42,66,0.4672897196261682,428,13,-0.25300400534045403
+2026_15_NYJ_ARI,15,ARI,defense,n_pass_rushers_avg,Average pass rushers (pass plays),average,pass_plays,4.095238095238095,42,66,4.429906542056075,428,13,-0.3346684468179797
+2026_15_NYJ_ARI,15,ARI,defense,n_defense_box_avg,Average defenders in box (all plays),average,all_scrimmage_plays,5.863636363636363,66,66,6.453634085213032,798,13,-0.589997721576669
+2026_15_NYJ_ARI,15,ARI,defense,n_offense_backfield_avg,Average offensive backfield players (all plays),average,all_scrimmage_plays,0.9848484848484848,66,66,1.1804511278195489,798,13,-0.1956026429710641
