@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-22T18:41:07.263173+00:00",
-  "snap_player_week_rows": 253,
-  "matched_player_week_rows": 253,
+  "generated_utc": "2026-12-29T19:33:37.590053+00:00",
+  "snap_player_week_rows": 272,
+  "matched_player_week_rows": 272,
   "unmatched_player_week_rows": 0,
   "match_rate": 1.0,
-  "weekly_stat_record_rows": 222,
-  "no_weekly_stat_record_rows": 31,
-  "weekly_stat_record_rate": 0.8774703557312253,
-  "total_snap_exposure": 10109,
-  "stats_record_snap_exposure": 9623,
-  "stats_record_snap_coverage_pct": 95.19240280937778,
+  "weekly_stat_record_rows": 239,
+  "no_weekly_stat_record_rows": 33,
+  "weekly_stat_record_rate": 0.8786764705882353,
+  "total_snap_exposure": 10483,
+  "stats_record_snap_exposure": 9963,
+  "stats_record_snap_coverage_pct": 95.03958790422588,
   "weeks": [
     1,
     2,
@@ -24,7 +24,8 @@
     11,
     12,
     14,
-    15
+    15,
+    16
   ],
   "limitations": [
     "Weekly defensive statistics are official box-score production, not charted player-level pressure or coverage impact.",

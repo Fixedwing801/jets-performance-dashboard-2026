@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-22T18:40:59.363271+00:00",
-  "source_rows_joined": 470,
+  "generated_utc": "2026-12-29T19:33:32.821046+00:00",
+  "source_rows_joined": 487,
   "weeks": [
     1,
     2,
@@ -15,7 +15,8 @@
     11,
     12,
     14,
-    15
+    15,
+    16
   ],
   "available_charting_fields": [
     "n_blitzers",

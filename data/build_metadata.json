@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-22T18:40:19.683731+00:00",
-  "source_rows": 38996,
-  "jets_game_side_rows": 28,
+  "generated_utc": "2026-12-29T19:33:10.197889+00:00",
+  "source_rows": 41761,
+  "jets_game_side_rows": 30,
   "weeks": [
     1,
     2,
@@ -17,12 +17,13 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "quality": {
-    "source_rows": 38996,
-    "eligible_scrimmage_plays": 27494,
-    "jets_game_side_rows": 28,
+    "source_rows": 41761,
+    "eligible_scrimmage_plays": 29458,
+    "jets_game_side_rows": 30,
     "weeks_present": [
       1,
       2,
@@ -38,14 +39,15 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
-    "missing_epa_rows": 448,
-    "scrimmage_plays_total": 27494,
+    "missing_epa_rows": 480,
+    "scrimmage_plays_total": 29458,
     "missing_epa_scrimmage_rows": 0,
     "missing_success_scrimmage_rows": 0,
     "missing_epa_by_play_type": {
-      "unknown": 448
+      "unknown": 480
     },
     "duplicate_game_play_keys": 0,
     "source_status": {
@@ -67,5 +69,5 @@
       "pbp_participation_2026.parquet": "pending_postseason"
     }
   },
-  "source_status_generated_utc": "2026-12-22T18:40:12.373607+00:00"
+  "source_status_generated_utc": "2026-12-29T19:33:04.907090+00:00"
 }
