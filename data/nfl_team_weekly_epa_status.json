@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T21:53:17.226268+00:00",
+  "generated_utc": "2026-12-29T19:33:12.429330+00:00",
   "source": "nflverse 2026 play-by-play; eligible run/pass plays with non-null EPA",
   "weeks": [
     1,
@@ -16,7 +16,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "teams": [
     "ARI",
@@ -53,7 +54,7 @@
     "WAS"
   ],
   "team_count": 32,
-  "rows": 896,
+  "rows": 960,
   "teams_by_week": {
     "1": 32,
     "2": 32,
@@ -69,7 +70,8 @@
     "12": 32,
     "13": 28,
     "14": 30,
-    "15": 32
+    "15": 32,
+    "16": 32
   },
   "week_status": {
     "1": {
@@ -236,6 +238,17 @@
       "teams_on_bye": 0,
       "missing_game_ids": [],
       "unexpected_game_ids": []
+    },
+    "16": {
+      "status": "all_scheduled_games_represented",
+      "games_expected": 16,
+      "games_present": 16,
+      "games_missing": 0,
+      "teams_scheduled": 32,
+      "teams_present": 32,
+      "teams_on_bye": 0,
+      "missing_game_ids": [],
+      "unexpected_game_ids": []
     }
   },
   "latest_week_team_count": 32,
@@ -245,9 +258,9 @@
   "latest_week_games_missing": 0,
   "latest_week_teams_on_bye": 0,
   "schedule_source_status": "available",
-  "schedule_last_successful_utc": "2026-12-29T21:53:07.166182+00:00",
+  "schedule_last_successful_utc": "2026-12-29T19:33:05.178533+00:00",
   "schedule_file_available": true,
-  "eligible_team_week_plays": 27494,
+  "eligible_team_week_plays": 29458,
   "bye_weeks_and_missing_team_weeks": "not zero-filled or interpolated",
   "validation": "passed: team/week keys, split denominators, weighted EPA, weekly offense/defense totals and schedule game-ID coverage where available"
 }
