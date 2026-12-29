@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-29T19:33:36.459821+00:00",
-  "joined_pass_plays": 16694,
+  "generated_utc": "2026-12-29T21:53:57.563543+00:00",
+  "joined_pass_plays": 15603,
   "teams": 32,
-  "jets_charted_pass_plays": 487,
+  "jets_charted_pass_plays": 470,
   "weeks": [
     1,
     2,
@@ -17,8 +17,7 @@
     11,
     12,
     14,
-    15,
-    16
+    15
   ],
   "opponent_adjustment": "For each Jets opponent, compare their EPA on passes against NYJ with their EPA on passes against all other defences in the same season.",
   "limitations": [

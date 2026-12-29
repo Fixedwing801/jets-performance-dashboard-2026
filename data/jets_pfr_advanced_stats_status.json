@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-29T19:33:40.584133+00:00",
+  "generated_utc": "2026-12-29T21:54:04.491578+00:00",
   "source": "nflverse PFR advanced statistics",
   "status": "available",
   "types": {
     "pass": {
       "file": "pfr_advstats_week_pass_2026.parquet",
       "status": "available",
-      "jets_rows": 16,
+      "jets_rows": 14,
       "columns": [
         "stat_type",
         "game_id",
@@ -38,7 +38,7 @@
     "rush": {
       "file": "pfr_advstats_week_rush_2026.parquet",
       "status": "available",
-      "jets_rows": 50,
+      "jets_rows": 46,
       "columns": [
         "stat_type",
         "game_id",
@@ -62,7 +62,7 @@
     "rec": {
       "file": "pfr_advstats_week_rec_2026.parquet",
       "status": "available",
-      "jets_rows": 105,
+      "jets_rows": 97,
       "columns": [
         "stat_type",
         "game_id",
@@ -87,7 +87,7 @@
     "def": {
       "file": "pfr_advstats_week_def_2026.parquet",
       "status": "available",
-      "jets_rows": 175,
+      "jets_rows": 159,
       "columns": [
         "stat_type",
         "game_id",
@@ -122,7 +122,7 @@
       ]
     }
   },
-  "jets_rows": 346,
+  "jets_rows": 316,
   "columns": [
     "stat_type",
     "game_id",
