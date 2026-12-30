@@ -8,7 +8,7 @@ game_id,week,opponent,side,metric,metric_label,metric_type,population,latest_val
 2026_16_NE_NYJ,16,NE,offense,is_qb_out_of_pocket_rate,QB out of pocket (pass plays),rate,pass_plays,0.3225806451612903,31,75,0.13318777292576414,458,14,0.18939287223552617
 2026_16_NE_NYJ,16,NE,offense,is_interception_worthy_rate,Interception-worthy (pass plays),rate,pass_plays,0.0,31,75,0.01965065502183404,458,14,-0.01965065502183404
 2026_16_NE_NYJ,16,NE,offense,is_drop_rate,Drop (pass plays),rate,pass_plays,0.0,31,75,0.05021834061135368,458,14,-0.05021834061135368
-2026_16_NE_NYJ,16,NE,offense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.6451612903225806,31,75,0.6986899563318777,458,14,-0.053528666009297066
+2026_16_NE_NYJ,16,NE,offense,is_catchable_ball_rate,Catchable ball (pass plays),rate,pass_plays,0.6774193548387096,31,75,0.6986899563318777,458,14,-0.021270601493168062
 2026_16_NE_NYJ,16,NE,offense,n_blitzers_avg,Average blitzers (pass plays),average,pass_plays,0.6774193548387096,31,75,0.4126637554585153,458,14,0.26475559938019433
 2026_16_NE_NYJ,16,NE,offense,n_pass_rushers_avg,Average pass rushers (pass plays),average,pass_plays,4.645161290322581,31,75,4.362445414847161,458,14,0.28271587547541976
 2026_16_NE_NYJ,16,NE,offense,n_defense_box_avg,Average defenders in box (all plays),average,all_scrimmage_plays,7.0,75,75,6.460071513706794,839,14,0.5399284862932063

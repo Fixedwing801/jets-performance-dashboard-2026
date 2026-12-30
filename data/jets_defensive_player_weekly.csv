@@ -45,7 +45,7 @@ player_id,player,week,assisted_tackles,forced_fumbles,interceptions,passes_defen
 00-0034789,M.Fitzpatrick,15,3,0,1,1,0,0,5,1
 00-0034789,M.Fitzpatrick,16,0,0,0,1,0,0,2,0
 00-0035617,T.Reeder,15,1,0,0,0,0,0,0,0
-00-0035617,T.Reeder,16,1,0,0,0,0,0,1,0
+00-0035617,T.Reeder,16,0,0,0,0,0,0,1,0
 00-0036500,J.Sherwood,1,2,0,0,0,0,0,2,0
 00-0036500,J.Sherwood,2,3,0,0,1,0,0,1,1
 00-0036500,J.Sherwood,3,4,0,0,0,0,0,4,1
@@ -91,7 +91,7 @@ player_id,player,week,assisted_tackles,forced_fumbles,interceptions,passes_defen
 00-0036987,B.Stephens,12,1,0,1,2,0,0,5,0
 00-0036987,B.Stephens,14,1,0,0,0,0,0,5,0
 00-0036987,B.Stephens,15,0,0,0,3,0,0,1,0
-00-0036987,B.Stephens,16,1,0,0,0,0,0,2,1
+00-0036987,B.Stephens,16,0,0,0,0,0,0,3,1
 00-0037083,K.Enagbare,1,1,0,0,0,1,1,1,1
 00-0037083,K.Enagbare,2,1,1,0,0,1,1,2,1
 00-0037083,K.Enagbare,3,0,0,0,0,0,0,2,0
@@ -107,7 +107,6 @@ player_id,player,week,assisted_tackles,forced_fumbles,interceptions,passes_defen
 00-0037083,K.Enagbare,15,0,0,0,1,4,0,1,0
 00-0037083,K.Enagbare,16,0,0,0,0,2,2,3,2
 00-0037526,M.McCrary-Ball,15,2,0,0,0,0,0,1,0
-00-0037526,M.McCrary-Ball,16,1,0,0,0,0,0,0,0
 00-0037744,T.McBride,15,0,0,0,0,0,0,1,0
 00-0038123,D.Belton,1,1,0,0,0,0,0,1,0
 00-0038123,D.Belton,2,2,0,0,0,0,0,4,0
@@ -171,7 +170,7 @@ player_id,player,week,assisted_tackles,forced_fumbles,interceptions,passes_defen
 00-0039886,T.Sweat,12,0,0,0,0,0,0,1,0
 00-0039886,T.Sweat,14,1,0,0,1,0,0,2,0
 00-0039886,T.Sweat,15,1,0,0,0,0,0,1,0
-00-0039886,T.Sweat,16,1,0,0,1,0,0,0,0
+00-0039886,T.Sweat,16,0,0,0,1,0,0,1,0
 00-0040133,A.Thomas,1,1,0,0,0,0,0,4,1
 00-0040133,A.Thomas,2,0,0,0,1,0,0,2,1
 00-0040133,A.Thomas,3,3,0,0,0,0,0,3,0
