@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_utc": "2026-12-30T10:55:00Z",
+  "checked_utc": "2026-12-31T08:52:01Z",
   "coverage": "Daily digest · last seven days",
-  "lead": "Three projected first-round picks and substantial 2027 cap room give New York unusual flexibility. The immediate question is which quarterback faces Minnesota and how other teams' results shift the draft board.",
+  "lead": "The QB decision is still open: Geno Smith, Josh Myers and Dylan Parham were limited on Wednesday, while Cade Klubnik and Garrett Wilson earned Week 16 awards and David Bailey was selected for the Pro Bowl. The draft board remains projected at 4, 8 and 12; Dallas is now certain to supply the earlier traded first.",
   "snapshots": [
     {
       "label": "2027 draft watch",
       "value": "#4 · #8 · #12",
-      "detail": "NFL.com projection entering Week 17: via IND, via DAL (the higher DAL/GB pick), and NYJ's own. Not final; tiebreaks and remaining games matter.",
+      "detail": "NFL.com Week 17 projection: Indianapolis, Dallas, then NYJ's own. Dallas can finish no better than 7–10, Green Bay no worse than 8–9, settling the origin of the conditional pick. Slots remain provisional.",
       "as_of": "2026-12-28",
       "source": "NFL.com",
       "url": "https://amp.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team"
@@ -15,62 +15,118 @@
     {
       "label": "2026 playoff position",
       "value": "6–9 · Eliminated",
-      "detail": "Third in the AFC East. Minnesota can clinch with a win or tie at MetLife; Buffalo's seeding could affect Week 18.",
+      "detail": "Third in the AFC East. Minnesota can clinch at MetLife with a win or tie. A Jacksonville loss or tie on Saturday can lock Buffalo into the AFC's top seed before Sunday.",
       "as_of": "2026-12-29",
       "source": "NFL playoff picture",
       "url": "https://www.nfl.com/standings/playoff-picture"
     },
     {
       "label": "2027 cap space",
-      "value": "~$98.9m",
-      "detail": "Projected headline space, reported from Over The Cap on 26 December; not effective spendable room after picks and roster filling. The league cap and contracts can change.",
-      "as_of": "2026-12-26",
-      "source": "NFL Trade Rumors (OTC figures)",
-      "url": "https://nfltraderumors.co/nfl-cap-space-1/?_bhlid=362883d15d8018ddb5cf4a41eb6626eef4a6dc08"
+      "value": "$98.94m headline",
+      "detail": "$67.73m effective (after projected rookies and filling 51 roster spots). OTC projects a $327m league cap; 41 signed players. These are estimates, not guaranteed final spending room.",
+      "as_of": "2026-12-31",
+      "source": "Over The Cap",
+      "url": "https://overthecap.com/salary-cap-space?mm-view=app"
     }
   ],
   "watch": [
     {
-      "title": "Colts at Browns",
-      "note": "An Indianapolis loss helps protect the projected No. 4 selection; wins by Tennessee or the Chargers could improve its relative position. Strength-of-schedule tiebreaks can change.",
-      "url": "https://amp.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team",
-      "source": "NFL.com draft order"
+      "title": "Washington at Jacksonville · Sat 2 Jan, 21:30 UK",
+      "note": "A Jaguars loss or tie gives Buffalo the AFC's No. 1 seed before Sunday. If Jacksonville wins, Buffalo can still clinch by beating or tying Miami.",
+      "source": "NFL Communications",
+      "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios"
     },
     {
-      "title": "Giants at Cowboys",
-      "note": "Dallas losing helps the pick acquired in the Quinnen Williams trade. Monitor Green Bay too: the Jets receive the earlier of Dallas's two 2027 first-round selections.",
-      "url": "https://www.nfl.com/news/stephen-jones-cowboys-feel-really-good-about-how-micah-parsons-trade-worked-out",
-      "source": "NFL.com trade terms"
+      "title": "Chiefs at Chargers · Sun 3 Jan, 01:00 UK",
+      "note": "A Chargers win could help Indianapolis move earlier if the Colts lose. A Tennessee win over Pittsburgh at 18:00 UK also matters; strength-of-schedule tiebreaks can change.",
+      "source": "NFL schedule",
+      "url": "https://www.nfl.com/news/week-17-schedule-change"
     },
     {
-      "title": "Vikings at Jets / Bills at Dolphins",
-      "note": "Minnesota is playing for a playoff berth. Buffalo can secure the AFC top seed; that could affect how Buffalo approaches the Jets finale, although resting players is not confirmed.",
-      "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios",
-      "source": "NFL communications"
+      "title": "Colts at Browns · Sun 3 Jan, 18:00 UK",
+      "note": "An Indianapolis loss helps protect the projected No. 4 pick. A win can push it later depending on other results and schedule strength.",
+      "source": "NFL.com draft order",
+      "url": "https://amp.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team"
+    },
+    {
+      "title": "Giants at Cowboys · Sun 3 Jan, 18:00 UK",
+      "note": "Dallas's own first is the pick New York will receive: DAL cannot overtake GB in wins. A Dallas loss can improve the projected No. 8 slot; Green Bay is no longer a direct pick-origin watch.",
+      "source": "NFL.com trade terms",
+      "url": "https://www.nfl.com/news/stephen-jones-cowboys-feel-really-good-about-how-micah-parsons-trade-worked-out"
+    },
+    {
+      "title": "Vikings at Jets / Bills at Dolphins · Sun 3 Jan, 18:00 UK",
+      "note": "Minnesota can clinch with a win or tie; Buffalo's seeding may already be settled or could be secured against Miami. Any Week 18 resting of Bills starters is not confirmed.",
+      "source": "NFL Communications",
+      "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios"
     }
   ],
   "items": [
     {
+      "id": "qb-week17-2026",
+      "category": "Roster & injuries",
+      "date": "2026-12-30",
+      "status": "Official practice report",
+      "title": "Geno Smith limited; offensive line injuries also matter",
+      "summary": "Smith (knee), C Josh Myers and LG Dylan Parham were limited in Wednesday's estimated walkthrough. Glenn still favours Smith if healthy; Klubnik took first-team reps too.",
+      "implication": "Friday's injury designations and the QB decision will matter against Brian Flores' pressure schemes. A limited walkthrough is not confirmation that anyone will start or miss the game.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-wednesday-12-30-2026"
+    },
+    {
+      "id": "bailey-rookie-2026",
+      "category": "Team performance",
+      "date": "2026-12-30",
+      "status": "Official selection",
+      "title": "David Bailey selected for the Pro Bowl as a rookie",
+      "summary": "Bailey has 13 sacks, 5.5 ahead of the next rookie, and has earned a 2027 Pro Bowl selection. He needs two more sacks to exceed Jevon Kearse's 14.5 official rookie mark.",
+      "implication": "Bailey's emergence gives the Jets a proven young edge-rush cornerstone; it strengthens the case for evaluating other defensive roster needs rather than assuming edge is the top draft priority.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/david-bailey-jets-rookie-named-2027-nfl-pro-bowl-team"
+    },
+    {
+      "id": "klubnik-award-w16",
+      "category": "Team performance",
+      "date": "2026-12-30",
+      "status": "Official award",
+      "title": "Klubnik voted a FedEx Air & Ground Player of the Week",
+      "summary": "The rookie earned the award after throwing for 260 yards and two touchdowns in relief of Geno against New England. The team reports that Glenn has also prepared him against unfamiliar pressure looks in practice.",
+      "implication": "The performance and preparation are encouraging signs but are not a starter decision. Two full starts would provide more useful evidence ahead of the 2027 draft.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/cade-klubnik-nfl-fedex-air-ground-player-of-the-week12-30-2026"
+    },
+    {
+      "id": "wilson-award-w16",
+      "category": "Team performance",
+      "date": "2026-12-30",
+      "status": "Official award",
+      "title": "Garrett Wilson named AFC Offensive Player of the Week",
+      "summary": "Seven catches for 126 yards and a touchdown against New England carried Wilson beyond 1,000 receiving yards for his fourth such season.",
+      "implication": "His production with both quarterbacks and connection with Klubnik are positive evidence for the young receiving corps. Minnesota provides a much tougher pass-defence test.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/garrett-wilson-afc-offensive-player-of-the-week-12-30-2026"
+    },
+    {
       "id": "draft-week17-2026",
       "category": "Draft",
       "date": "2026-12-28",
-      "status": "Projection",
-      "title": "Jets hold three early projected first-round picks",
-      "summary": "NFL.com's Week 17 board puts the Colts pick fourth, the Dallas pick eighth and New York's own twelfth. Other outlets may rank ties differently.",
-      "implication": "Track the Colts, Cowboys, Packers and teams clustered on similar records. The first two acquired selections are independent of the Jets' own result; the third is not.",
+      "status": "Projection; pick origin settled",
+      "title": "Three projected early firsts, with Dallas the confirmed origin of its traded selection",
+      "summary": "NFL.com's latest board: No. 4 via Indianapolis, No. 8 via Dallas, No. 12 own pick. Dallas (5–10) cannot finish with more than seven wins; Green Bay (8–7) cannot finish with fewer than eight.",
+      "implication": "Focus on Indianapolis and Dallas results, plus teams with nearby records. New York's own result directly affects its original pick; strength-of-schedule tiebreaks can change all three slots. None are final.",
       "source": "NFL.com",
       "url": "https://amp.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team"
     },
     {
-      "id": "qb-week17-2026",
-      "category": "Roster & injuries",
-      "date": "2026-12-28",
-      "status": "Reported by team",
-      "title": "Quarterback decision depends on Geno Smith's knee",
-      "summary": "Aaron Glenn says Smith starts against Minnesota if healthy. Cade Klubnik stepped in after Smith's knee injury last Sunday.",
-      "implication": "Klubnik's possible start is an evaluation opportunity before the 2027 quarterback decisions. Do not treat his start as confirmed.",
-      "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026"
+      "id": "cap-week17-2026",
+      "category": "Cap & contracts",
+      "date": "2026-12-31",
+      "status": "Projected · tracker checked today",
+      "title": "Cap room remains substantial, but effective space is lower",
+      "summary": "Over The Cap's current 2027 projection puts the Jets third for headline space ($98.94m), with $67.73m effective once its projected rookie class and 51-player roster are accounted for.",
+      "implication": "Plan free agency using effective room as the better starting point, not the headline total. Future contracts, rookie slots and league cap assumptions can change the number.",
+      "source": "Over The Cap",
+      "url": "https://overthecap.com/salary-cap-space?mm-view=app"
     },
     {
       "id": "playoff-week17-2026",
@@ -79,42 +135,20 @@
       "status": "Official scenarios",
       "title": "Minnesota can book a playoff berth at MetLife",
       "summary": "The Vikings clinch with a win or tie, a Seattle loss, or a Rams loss or tie. Buffalo can secure the AFC's first seed with a win or tie or a Jacksonville loss or tie.",
-      "implication": "The Jets are out, but the Vikings' urgency and potential Week 18 Buffalo selection decisions are meaningful context for the remaining games.",
+      "implication": "The Jets are out, but Minnesota's urgency and whether Buffalo seals the top seed before Week 18 are meaningful context. Buffalo clinches Saturday if Jacksonville loses or ties; resting starters remains speculative.",
       "source": "NFL Communications",
       "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios"
     },
     {
-      "id": "cap-week17-2026",
-      "category": "Cap & contracts",
-      "date": "2026-12-26",
-      "status": "Projected",
-      "title": "New York among the league's largest projected 2027 cap buffers",
-      "summary": "A dated Over The Cap-sourced league comparison lists the Jets third at about $98.9m of headline cap space.",
-      "implication": "This supports flexibility to retain priority players and pursue free agents, but rookie contracts, roster needs, guarantees and future cap assumptions will reduce practical room.",
-      "source": "NFL Trade Rumors",
-      "url": "https://nfltraderumors.co/nfl-cap-space-1/?_bhlid=362883d15d8018ddb5cf4a41eb6626eef4a6dc08"
-    },
-    {
-      "id": "film-week16-2026",
-      "category": "Team performance",
-      "date": "2026-12-29",
-      "status": "Team analysis",
-      "title": "Improving defence helped shut out New England",
-      "summary": "The Jets' film review highlights a second-quarter defensive stop in their 34–0 Week 16 win and recent improvement in run defence.",
-      "implication": "Follow whether the better defensive form continues against the playoff-chasing Vikings; separate the recent trend from the full-season baseline.",
-      "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/film-breakdown-the-second-quarter-defensive-stop-that-kept-the-jets-in-control"
-    },
-    {
-      "id": "bailey-rookie-2026",
-      "category": "League watch",
-      "date": "2026-12-29",
-      "status": "Official statistics",
-      "title": "David Bailey within reach of a rookie sack record",
-      "summary": "NFL's Week 17 preview places Bailey at 13 sacks, close to Jevon Kearse's 14.5 rookie benchmark.",
-      "implication": "A useful player-development storyline in the final two games; it may inform how the Jets prioritise other needs in the draft.",
-      "source": "NFL Communications",
-      "url": "https://media.nfl.com/football-information/2026/weekly-preview---capsules-/week-17-nfl-preview---capsules-"
+      "id": "glenn-future-2026",
+      "category": "Coaching",
+      "date": "2026-12-28",
+      "status": "Reported ownership comments",
+      "title": "Glenn's future remains publicly unresolved",
+      "summary": "After the 34–0 Patriots win, owner Woody Johnson indicated there were still two games to play rather than confirming whether Glenn would return.",
+      "implication": "The team's late improvement and the decision about quarterback evaluation must be weighed alongside coaching continuity. There is no confirmed 2027 coaching decision.",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/woody-johnson-on-decision-on-aaron-glenns-future-still-a-couple-of-games-to-go"
     }
   ]
 }
