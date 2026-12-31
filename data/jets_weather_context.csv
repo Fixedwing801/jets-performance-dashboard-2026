@@ -60,7 +60,7 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_04_LA_PHI,2026-10-04,4,2026,Lincoln Financial Field,Lincoln Financial Field,outdoors,62.0,9.0,PHI,LA,PHI,LA,62.0,9.0,,,,
 2026_04_MIA_MIN,2026-10-04,4,2026,U.S. Bank Stadium,U.S. Bank Stadium,dome,,,MIN,MIA,MIN,MIA,,,,,,
 2026_04_NE_BUF,2026-10-04,4,2026,Highmark Stadium,Highmark Stadium,outdoors,69.0,11.0,BUF,NE,BUF,NE,69.0,11.0,,,,
-2026_04_NYJ_CHI,2026-10-04,4,2026,Soldier Field,Soldier Field,outdoors,72.0,3.0,CHI,NYJ,CHI,NYJ,72.0,3.0,32.0,-0.11407080939119804,86.0,0.052000729577775705
+2026_04_NYJ_CHI,2026-10-04,4,2026,Soldier Field,Soldier Field,outdoors,72.0,3.0,CHI,NYJ,CHI,NYJ,72.0,3.0,32.0,-0.11408788543668327,86.0,0.051914235270222917
 2026_04_PIT_CLE,2026-10-01,4,2026,Huntington Bank Field,Huntington Bank Field,outdoors,77.0,11.0,CLE,PIT,CLE,PIT,77.0,11.0,,,,
 2026_04_TEN_BAL,2026-10-04,4,2026,M&T Bank Stadium,M&T Bank Stadium,outdoors,62.0,6.0,BAL,TEN,TEN,BAL,62.0,6.0,,,,
 2026_05_BAL_ATL,2026-10-11,5,2026,Mercedes-Benz Stadium,Mercedes-Benz Stadium,open,,,ATL,BAL,BAL,ATL,,,,,,
@@ -115,7 +115,7 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_08_IND_JAX,2026-11-01,8,2026,EverBank Stadium,EverBank Stadium,outdoors,,,JAX,IND,IND,JAX,,,,,,
 2026_08_KC_DEN,2026-11-01,8,2026,Empower Field at Mile High,Empower Field at Mile High,outdoors,,,DEN,KC,KC,DEN,,,,,,
 2026_08_LAC_LA,2026-11-01,8,2026,SoFi Stadium,SoFi Stadium,dome,,,LA,LAC,LAC,LA,,,,,,
-2026_08_LV_NYJ,2026-11-01,8,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYJ,LV,NYJ,LV,,,61.0,0.18282022216277213,58.0,0.19700358363981715
+2026_08_LV_NYJ,2026-11-01,8,2026,MetLife Stadium,MetLife Stadium,outdoors,,,NYJ,LV,NYJ,LV,,,61.0,0.18282022216277213,58.0,0.19700358363981718
 2026_08_MIN_DET,2026-11-01,8,2026,Ford Field,Ford Field,dome,,,DET,MIN,MIN,DET,,,,,,
 2026_08_NE_MIA,2026-11-01,8,2026,Hard Rock Stadium,Hard Rock Stadium,outdoors,,,MIA,NE,MIA,NE,,,,,,
 2026_08_PHI_WAS,2026-11-01,8,2026,Northwest Stadium,Northwest Stadium,outdoors,,,WAS,PHI,WAS,PHI,,,,,,
@@ -220,7 +220,7 @@ game_id,game_date,week,season,stadium,game_stadium,roof,temp,wind,home_team,away
 2026_15_MIA_GB,2026-12-20,15,2026,Lambeau Field,Lambeau Field,outdoors,,,GB,MIA,GB,MIA,,,,,,
 2026_15_NE_KC,2026-12-21,15,2026,Arrowhead Stadium,GEHA Field at Arrowhead Stadium,outdoors,,,KC,NE,KC,NE,,,,,,
 2026_15_NO_TB,2026-12-20,15,2026,Raymond James Stadium,Raymond James Stadium,outdoors,,,TB,NO,NO,TB,,,,,,
-2026_15_NYJ_ARI,2026-12-20,15,2026,State Farm Stadium,State Farm Stadium,open,,,ARI,NYJ,NYJ,ARI,,,67.0,0.049245488714725436,66.0,-0.17054033462900042
+2026_15_NYJ_ARI,2026-12-20,15,2026,State Farm Stadium,State Farm Stadium,open,,,ARI,NYJ,NYJ,ARI,,,67.0,0.049245488714725436,66.0,-0.17053896895833598
 2026_15_SEA_PHI,2026-12-19,15,2026,Lincoln Financial Field,Lincoln Financial Field,outdoors,,,PHI,SEA,PHI,SEA,,,,,,
 2026_15_SF_LAC,2026-12-17,15,2026,SoFi Stadium,SoFi Stadium,dome,,,LAC,SF,LAC,SF,,,,,,
 2026_16_ARI_NO,2026-12-27,16,2026,Caesars Superdome,Caesars Superdome,dome,,,NO,ARI,NO,ARI,,,,,,

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T18:58:48.996341+00:00",
+  "generated_utc": "2026-12-31T19:27:08.984080+00:00",
   "source": "nflverse 2026 play-by-play",
   "latest_week": 16,
   "forecast_week": 17,
@@ -17,49 +17,49 @@
       "side": "defense",
       "model": "blended_recent_and_season",
       "observations": 384,
-      "mae": 0.13616732215794777,
-      "rmse": 0.1725096255826304,
-      "mean_error": 0.009587603937347288
+      "mae": 0.13616653638728474,
+      "rmse": 0.1725093369882239,
+      "mean_error": 0.009587200668906072
     },
     {
       "side": "defense",
       "model": "team_season_average",
       "observations": 384,
-      "mae": 0.13473173792475193,
-      "rmse": 0.1711752279923395,
-      "mean_error": 0.010517167310540856
+      "mae": 0.13473042083987827,
+      "rmse": 0.17117442824278362,
+      "mean_error": 0.010516645289547056
     },
     {
       "side": "defense",
       "model": "league_average",
       "observations": 384,
-      "mae": 0.1346692929317512,
-      "rmse": 0.16839803046197577,
-      "mean_error": 0.01246599928998216
+      "mae": 0.13466741238810018,
+      "rmse": 0.16839691151517464,
+      "mean_error": 0.012465351973724373
     },
     {
       "side": "offense",
       "model": "blended_recent_and_season",
       "observations": 384,
-      "mae": 0.1336530489844037,
-      "rmse": 0.16572313733593488,
-      "mean_error": 0.010393022033232046
+      "mae": 0.1336526437342984,
+      "rmse": 0.16572305721740835,
+      "mean_error": 0.010392495724858064
     },
     {
       "side": "offense",
       "model": "team_season_average",
       "observations": 384,
-      "mae": 0.134851765123245,
-      "rmse": 0.16757177198433343,
-      "mean_error": 0.012304033578143256
+      "mae": 0.13485055056318487,
+      "rmse": 0.16757121714130174,
+      "mean_error": 0.012303346435818083
     },
     {
       "side": "offense",
       "model": "league_average",
       "observations": 384,
-      "mae": 0.1346692929317512,
-      "rmse": 0.16839803046197574,
-      "mean_error": 0.012465999289982157
+      "mae": 0.13466741238810018,
+      "rmse": 0.16839691151517464,
+      "mean_error": 0.012465351973724378
     }
   ]
 }
