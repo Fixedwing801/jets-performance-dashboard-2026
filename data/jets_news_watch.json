@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_utc": "2027-01-01T08:07:45Z",
+  "checked_utc": "2027-01-02T08:12:36Z",
   "coverage": "Daily digest · last seven days",
-  "lead": "Geno Smith and Dylan Parham stayed limited on Thursday, but centre Josh Myers returned to full practice. Cade Klubnik collected another award and his downfield accuracy stands out. Overnight, Cincinnati clinched the AFC North, leaving Baltimore at 5–10–1 in the draft-order race. Friday's final injury report is the next major Jets checkpoint.",
+  "lead": "Geno Smith is officially questionable for Sunday after three limited sessions; Aaron Glenn is keeping the quarterback decision open until game time. Josh Myers and Dylan Parham returned to full practice, while Minnesota has injury concerns on the left side of its line. Over The Cap's effective 2027 projection has dipped to $67.02m.",
   "snapshots": [
     {
       "label": "2027 draft watch",
@@ -15,16 +15,16 @@
     {
       "label": "2026 playoff position",
       "value": "6–9 · Eliminated",
-      "detail": "Third in AFC East, eliminated. Cincinnati clinched AFC North on Thursday. Minnesota can clinch at MetLife with a win or tie, and Buffalo can secure the top AFC seed this weekend.",
-      "as_of": "2027-01-01",
+      "detail": "Third in AFC East, eliminated. Minnesota qualifies with a win or tie, Seattle loss, or Rams loss/tie. Buffalo can secure the top AFC seed this weekend; Cincinnati has clinched the AFC North.",
+      "as_of": "2027-01-02",
       "source": "NFL playoff picture",
       "url": "https://www.nfl.com/standings/playoff-picture"
     },
     {
       "label": "2027 cap space",
       "value": "$98.94m headline",
-      "detail": "$67.73m effective (after projected rookies and filling 51 roster spots). OTC projects a $327m league cap; 41 signed players. These are estimates, not guaranteed final spending room.",
-      "as_of": "2027-01-01",
+      "detail": "$67.02m effective after projected rookies and filling 51 roster spots (down $0.72m since yesterday's check). OTC assumes a $327m league cap; 41 active players. Projections are not final spending room.",
+      "as_of": "2027-01-02",
       "source": "Over The Cap",
       "url": "https://overthecap.com/salary-cap-space?mm-view=app"
     }
@@ -56,7 +56,7 @@
     },
     {
       "title": "Vikings at Jets / Bills at Dolphins · Sun 3 Jan, 18:00 UK",
-      "note": "Minnesota can clinch with a win or tie. Check Friday's game designations for Smith and Parham; Myers returned to full practice Thursday. Buffalo may already have the top seed or clinch against Miami; resting starters next week is unconfirmed.",
+      "note": "Smith and Parham are questionable; Myers has no game designation. Watch for the starting QB and Minnesota's left-side offensive line inactives. Buffalo can clinch the AFC's top seed; Week 18 resting remains speculation.",
       "source": "NFL Communications",
       "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios"
     }
@@ -65,13 +65,68 @@
     {
       "id": "qb-week17-2026",
       "category": "Roster & injuries",
-      "date": "2026-12-31",
-      "status": "Official practice report",
-      "title": "Geno Smith still limited; Josh Myers back to full practice",
-      "summary": "Thursday's official report lists Smith and LG Dylan Parham as limited with knee injuries. C Josh Myers improved to full participation, and defensive lineman Tyler Baron remained full within his practice window.",
-      "implication": "Positive news for the protection calls against Minnesota. Friday's game designations matter; Smith's status and Klubnik's potential first start are not decided by a limited practice.",
+      "date": "2027-01-01",
+      "status": "Official final injury report",
+      "title": "Geno Smith questionable; quarterback decision at game time",
+      "summary": "Smith was limited all week with a knee injury. Dylan Parham returned to full practice Friday but remains questionable, as does Tyler Baron. Josh Myers practised fully and has no injury designation.",
+      "implication": "Glenn is evaluating Smith through Saturday; Klubnik would make his first NFL start if Smith cannot play. No starter is confirmed. Myers' availability helps against Minnesota's aggressive front.",
       "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-thursday-12-31-2026"
+      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-friday-01-01-2026"
+    },
+    {
+      "id": "min-injury-w17-2026",
+      "category": "Matchup",
+      "date": "2027-01-01",
+      "status": "Official final injury report",
+      "title": "Vikings' left tackle and left guard questionable",
+      "summary": "Christian Darrisaw (ankle) and Joe Huber (knee) missed Friday's practice and are questionable. Reserve tackle Ryan Van Demark is also questionable; linebacker Kyle Van Noy is out.",
+      "implication": "If either starting lineman is unavailable, New York's pass rush could gain a favourable matchup against Kirk Cousins. David Bailey's rookie sack-record pursuit is another reason to follow the inactives.",
+      "source": "Minnesota Vikings",
+      "url": "https://www.vikings.com/news/jets-injury-report-week-17-2026-nfl-season"
+    },
+    {
+      "id": "min-preview-2026-w17",
+      "category": "Matchup",
+      "date": "2026-12-31",
+      "status": "Team preview · analysis",
+      "title": "Reich trusts Klubnik's preparation; Flores presents a new test",
+      "summary": "Frank Reich said he regularly told Glenn that Klubnik prepared as if he were starting. Minnesota ranks tied first in points allowed (16.3 per game) and first in sacks per pass attempt (12.18%).",
+      "implication": "Reich's account is evidence that the staff values the rookie's preparation, not that Glenn has changed his starter. Protection calls, quick answers against pressure and the run game (135.4 yards/game over the Jets' last five) will matter.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/jets-vikings-game-preview-fight-fire-with-fire"
+    },
+    {
+      "id": "manning-decision-2027",
+      "category": "Draft",
+      "date": "2027-01-01",
+      "status": "Reported player comments · no declaration",
+      "title": "Arch Manning still undecided on 2027 draft entry",
+      "summary": "Reuters reported that the Texas quarterback said Thursday he had not decided whether to enter the NFL draft and would consider his future once the college season ends.",
+      "implication": "The Jets' three first-rounders give them options, but whether Manning and other eligible quarterbacks declare shapes the actual talent pool. Do not treat him as a confirmed prospect in the 2027 class.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/texas-qb-arch-manning-focused-rose-bowl-amid-uncertainty-over-future--flm-2027-01-01/"
+    },
+    {
+      "id": "cap-week17-2026",
+      "category": "Cap & contracts",
+      "date": "2027-01-02",
+      "status": "Projected · tracker checked 2 Jan",
+      "title": "Effective cap projection falls by $0.72m",
+      "summary": "OTC's projected 2027 headline space is unchanged at $98.94m (third highest), but effective room has moved from $67.73m to $67.02m after the estimated rookie class and filling to 51.",
+      "implication": "The effective figure is a more useful planning baseline. The live tracker has changed; no particular signing or cause for that change is confirmed.",
+      "source": "Over The Cap",
+      "url": "https://overthecap.com/salary-cap-space?mm-view=app"
+    },
+    {
+      "id": "klubnik-award-w16",
+      "category": "Team performance",
+      "date": "2026-12-31",
+      "status": "Official award",
+      "title": "Klubnik adds Rookie of the Week recognition",
+      "summary": "After Wednesday's FedEx award, Klubnik earned the Pepsi NFL Rookie of the Week award. Next Gen Stats credited him with 9 completions on 11 attempts for 172 yards and a TD on passes travelling at least 10 air yards against New England.",
+      "implication": "The official scoring summary shows his first TD drive began at 7–0, the 99-yard second TD drive at 24–0. This was not all garbage time, but he has yet to start a game. Minnesota would provide stronger evidence for 2027 planning.",
+      "source": "New York Jets",
+      "url": "https://www.newyorkjets.com/news/cade-klubnik-named-nfl-pepsi-rookie-of-the-week-12-31-2026"
     },
     {
       "id": "bailey-rookie-2026",
@@ -85,48 +140,15 @@
       "url": "https://www.newyorkjets.com/news/david-bailey-jets-rookie-named-2027-nfl-pro-bowl-team"
     },
     {
-      "id": "min-preview-2026-w17",
-      "category": "Matchup",
-      "date": "2026-12-31",
-      "status": "Team preview · analysis",
-      "title": "How New York can counter Minnesota's pressure",
-      "summary": "The official preview describes the Vikings as tied first in points allowed (16.3 per game) and first in sacks per pass attempt (12.18%). The Jets averaged 135.4 rushing yards over their last five games.",
-      "implication": "Run efficiency, clear protection calls and quickly identifying hot receivers could be especially valuable. The Jets' improved run game offers an alternative to relying entirely on the quarterback against Brian Flores.",
-      "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/jets-vikings-game-preview-fight-fire-with-fire"
-    },
-    {
-      "id": "klubnik-award-w16",
-      "category": "Team performance",
-      "date": "2026-12-31",
-      "status": "Official award",
-      "title": "Klubnik adds Rookie of the Week recognition",
-      "summary": "After Wednesday's FedEx award, Klubnik earned the Pepsi NFL Rookie of the Week award. Next Gen Stats credited him with 9 completions on 11 attempts for 172 yards and a TD on passes travelling at least 10 air yards against New England.",
-      "implication": "His most encouraging signal was genuine downfield execution, not just short completions. It is still a small sample; a full start against Minnesota would be more revealing for 2027 planning.",
-      "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/cade-klubnik-named-nfl-pepsi-rookie-of-the-week-12-31-2026"
-    },
-    {
       "id": "cin-bal-result-2026-w17",
       "category": "League watch",
       "date": "2026-12-31",
       "status": "Final result",
       "title": "Cincinnati clinches division; Ravens lose in overtime",
       "summary": "The Bengals beat Baltimore 37–30 in overtime and are now 11–5, clinching the AFC North. Baltimore falls to 5–10–1.",
-      "implication": "Baltimore is still below the Jets in winning percentage, placing it among the clubs affecting New York's own first-round slot. The remaining Week 17 and 18 results and strength-of-schedule tiebreaks will determine the final order.",
+      "implication": "If New York loses both remaining games (6–11), a Baltimore win against Pittsburgh in Week 18 moves the Ravens behind the Jets in draft priority; a Ravens loss keeps them ahead, a tie sends it to strength of schedule. This is one conditional branch, not a projected final slot.",
       "source": "Baltimore Ravens",
       "url": "https://www.baltimoreravens.com/news/game-recap-ravens-fall-to-bengals-new-years-eve-week-17"
-    },
-    {
-      "id": "wilson-award-w16",
-      "category": "Team performance",
-      "date": "2026-12-30",
-      "status": "Official award",
-      "title": "Garrett Wilson named AFC Offensive Player of the Week",
-      "summary": "Seven catches for 126 yards and a touchdown against New England carried Wilson beyond 1,000 receiving yards for his fourth such season.",
-      "implication": "His production with both quarterbacks and connection with Klubnik are positive evidence for the young receiving corps. Minnesota provides a much tougher pass-defence test.",
-      "source": "New York Jets",
-      "url": "https://www.newyorkjets.com/news/garrett-wilson-afc-offensive-player-of-the-week-12-30-2026"
     },
     {
       "id": "draft-week17-2026",
@@ -138,28 +160,6 @@
       "implication": "Focus on Indianapolis and Dallas results, plus teams with nearby records. New York's own result directly affects its original pick; strength-of-schedule tiebreaks can change all three slots. None are final.",
       "source": "NFL.com",
       "url": "https://amp.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team"
-    },
-    {
-      "id": "cap-week17-2026",
-      "category": "Cap & contracts",
-      "date": "2027-01-01",
-      "status": "Projected · tracker checked 1 Jan",
-      "title": "Cap room remains substantial, but effective space is lower",
-      "summary": "Over The Cap's 2027 projections remain unchanged at $98.94m headline (third highest) and $67.73m effective after projected rookie signings and filling to 51.",
-      "implication": "Plan free agency using effective room as the better starting point, not the headline total. Future contracts, rookie slots and league cap assumptions can change the number.",
-      "source": "Over The Cap",
-      "url": "https://overthecap.com/salary-cap-space?mm-view=app"
-    },
-    {
-      "id": "playoff-week17-2026",
-      "category": "Playoffs",
-      "date": "2026-12-29",
-      "status": "Official scenarios",
-      "title": "Minnesota can book a playoff berth at MetLife",
-      "summary": "The Vikings clinch with a win or tie, a Seattle loss, or a Rams loss or tie. Buffalo can secure the AFC's first seed with a win or tie or a Jacksonville loss or tie.",
-      "implication": "The Jets are out, but Minnesota's urgency and whether Buffalo seals the top seed before Week 18 are meaningful context. Buffalo clinches Saturday if Jacksonville loses or ties; resting starters remains speculative.",
-      "source": "NFL Communications",
-      "url": "https://media.nfl.com/football-information/2026/playoff-scenarios/week-17-playoff-scenarios"
     },
     {
       "id": "glenn-future-2026",
